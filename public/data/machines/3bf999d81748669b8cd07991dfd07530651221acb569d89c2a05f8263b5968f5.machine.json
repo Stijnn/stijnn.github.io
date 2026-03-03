@@ -1,0 +1,94 @@
+{
+    "info": {
+        "academy_modules": [],
+        "active": true,
+        "authUserFirstRootTime": "4D 19H 35M",
+        "authUserFirstUserTime": "4D 18H 25M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/d419202507a3bbf06e764c1c4a524f66.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 292,
+            "counterBrainFuck": 78,
+            "counterCake": 352,
+            "counterEasy": 2251,
+            "counterExHard": 24,
+            "counterHard": 207,
+            "counterMedium": 802,
+            "counterTooEasy": 1637,
+            "counterTooHard": 69,
+            "counterVeryEasy": 599
+        },
+        "free": true,
+        "has_changelog": false,
+        "id": 835,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2026-02-19 14:35:36",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/5846723e-9324-4ee3-9e09-d08357ee1359-avatar.png",
+            "id": 305136,
+            "isRespected": false,
+            "name": "WackyH4cker",
+            "profile_url": "https://app.hackthebox.com/profile/305136"
+        },
+        "maker2": null,
+        "name": "WingData",
+        "os": "Linux",
+        "ownRank": 3771,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 20,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2026-02-14T19:00:00.000Z",
+        "requiredSubscription": null,
+        "retired": false,
+        "reviews_count": 403,
+        "rootBlood": {
+            "blood_difference": "0H 20M 1S",
+            "created_at": "2026-02-14T19:20:01.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/4bc9044c-a70a-45b3-83e1-28c8f738f9fd-avatar.png",
+                "id": 1102126,
+                "name": "Arsen44"
+            }
+        },
+        "root_owns_count": 6087,
+        "season_id": 13,
+        "show_go_vip": false,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 3.7,
+        "start_mode": "join",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": null,
+        "userBlood": {
+            "blood_difference": "0H 7M 18S",
+            "created_at": "2026-02-14T19:07:18.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/4014bd4e-7712-418e-b2cb-594b4bd9be06-avatar.png",
+                "id": 588513,
+                "name": "Opcode"
+            }
+        },
+        "user_can_review": false,
+        "user_owns_count": 6931
+    }
+}

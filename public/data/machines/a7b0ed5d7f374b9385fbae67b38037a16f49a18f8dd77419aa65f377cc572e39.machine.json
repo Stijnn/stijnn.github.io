@@ -1,0 +1,195 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 23,
+                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+                "name": "File Inclusion",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/23"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 88,
+                "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
+                "name": "Introduction to Python 3",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/88"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "6D 2H 4M",
+        "authUserFirstUserTime": "6D 1H 58M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/f1b62ff0ca396177736e8fc2dbbaa64e.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Medium",
+        "feedbackForChart": {
+            "counterBitHard": 256,
+            "counterBrainFuck": 21,
+            "counterCake": 37,
+            "counterEasy": 84,
+            "counterExHard": 18,
+            "counterHard": 217,
+            "counterMedium": 315,
+            "counterTooEasy": 128,
+            "counterTooHard": 76,
+            "counterVeryEasy": 26
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 526,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2023-02-03 21:04:30",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/5e058682-1fb0-400c-93ed-e69613340e0f-avatar.png",
+            "id": 389926,
+            "isRespected": false,
+            "name": "kavigihan",
+            "profile_url": "https://app.hackthebox.com/profile/389926"
+        },
+        "maker2": null,
+        "name": "Encoding",
+        "os": "Linux",
+        "ownRank": 430,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2023-01-28T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 119,
+        "rootBlood": {
+            "blood_difference": "0H 59M 15S",
+            "created_at": "2023-01-28T19:59:15.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+                "id": 77141,
+                "name": "jkr"
+            }
+        },
+        "root_owns_count": 1396,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 3.3,
+        "start_mode": "spawn",
+        "static_points": 30,
+        "switchServerWarning": null,
+        "synopsis": "Encoding is a Medium difficulty Linux machine that features a web application vulnerable to Local File Read. Through the ability to read arbitrary files on the target, the attacker can first exploit a PHP LFI vulnerability in the web application to gain access to the server as the `www-data` user. They can then discover a script on the server, called `git-commit.sh`, which allows them to commit code as the James user. By inspecting the `utils.php` file, the attacker can discover that the script is run as the `svc` user with sudo privileges. Through a malicious Git hook, the attacker can grab the SSH key for the `svc` user. This user can restart services as the root user through sudo. The attacker could abuse this privilege to execute arbitrary code as root by modifying an existing service file or creating a new one.",
+        "userBlood": {
+            "blood_difference": "0H 56M 52S",
+            "created_at": "2023-01-28T19:56:52.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+                "id": 77141,
+                "name": "jkr"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 1426
+    }
+}

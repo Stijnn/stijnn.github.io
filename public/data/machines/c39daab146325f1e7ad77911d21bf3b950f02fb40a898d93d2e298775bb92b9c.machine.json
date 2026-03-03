@@ -1,0 +1,275 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 48,
+                "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
+                "name": "Whitebox Pentesting 101: Command Injection",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/48"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 109,
+                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+                "name": "Command Injections",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/109"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/160/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 160,
+                "logo": "https://academy.hackthebox.com/storage/modules/160/logo.png",
+                "name": "Web Service & API Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/160"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/38/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 38,
+                "logo": "https://academy.hackthebox.com/storage/modules/38/logo.png",
+                "name": "Secure Coding 101: JavaScript",
+                "tier": {
+                    "color": "purple",
+                    "id": 5,
+                    "name": "Tier IV",
+                    "number": 4
+                },
+                "url": "https://academy.hackthebox.com/module/details/38"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 77,
+                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+                "name": "Getting Started",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/77"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/110/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 110,
+                "logo": "https://academy.hackthebox.com/storage/modules/110/logo.png",
+                "name": "Using Web Proxies",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/110"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "3M 16D 4H",
+        "authUserFirstUserTime": "3M 16D 3H",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/c05aacfbe9bd98ea2840070538283b1e.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 1085,
+            "counterBrainFuck": 177,
+            "counterCake": 429,
+            "counterEasy": 2502,
+            "counterExHard": 93,
+            "counterHard": 773,
+            "counterMedium": 2675,
+            "counterTooEasy": 2686,
+            "counterTooHard": 244,
+            "counterVeryEasy": 807
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 408,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2022-02-15 22:31:37",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/c39f4004-2312-43b9-ae91-a75dd1e99f4c-avatar.png",
+            "id": 485024,
+            "isRespected": false,
+            "name": "z9fr",
+            "profile_url": "https://app.hackthebox.com/profile/485024"
+        },
+        "maker2": null,
+        "name": "Secret",
+        "os": "Linux",
+        "ownRank": 6289,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2021-10-30T18:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 140,
+        "rootBlood": {
+            "blood_difference": "1H 26M 39S",
+            "created_at": "2021-10-30T19:26:39.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "root_owns_count": 9781,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.3,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "Secret is an easy Linux machine that features a website that provides the source code for a custom authentication API. Enumeration of the provided source code reveals that it is in fact a `git` repository. Reviewing previous commits reveals the secret required to sign the JWT tokens that are used by the API to authenticate users. Reviewing  the source code the endpoint `/logs` is found to be vulnerable to command injection attacks provided that the user accessing it has a token to verify his identity as `theadmin`. Having the secret to sign a JWT token we can forge a malicious token to spoof our identity as `theadmin` and exploit the vulnerable endpoint in order to get a reverse shell on the remote machine as the user `dasith`.  Enumerating the remote file system, a SUID binary is found along with it&amp;amp;amp;#039;s source code. The SUID binary runs as `root` and reads any file on the remote system. Furthermore, core dumps are enabled meaning that if a crash occurs during the operation of the binary and a sensitive file is loaded, the core dump will have the file&amp;amp;amp;#039;s contents. Exploiting this path we can get the contents of root&amp;amp;amp;#039;s SSH key and get a shell as`root` on the remote machine.",
+        "userBlood": {
+            "blood_difference": "1H 7M 31S",
+            "created_at": "2021-10-30T19:07:31.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 11203
+    }
+}

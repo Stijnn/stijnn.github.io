@@ -1,0 +1,194 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 54,
+                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+                "name": "Attacking Web Applications with Ffuf",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/54"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 109,
+                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+                "name": "Command Injections",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/109"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 20,
+                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+                "name": "Cracking Passwords with Hashcat",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/20"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "8D 20H 11M",
+        "authUserFirstUserTime": "8D 20H 10M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/eaed7cd01e84ef5c6ec7d949d1d61110.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 958,
+            "counterBrainFuck": 140,
+            "counterCake": 4913,
+            "counterEasy": 5238,
+            "counterExHard": 38,
+            "counterHard": 648,
+            "counterMedium": 2118,
+            "counterTooEasy": 4933,
+            "counterTooHard": 143,
+            "counterVeryEasy": 2349
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 559,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2023-09-11 15:11:32",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/5389411e-5004-494f-82af-c559302f086a-avatar.png",
+            "id": 1005191,
+            "isRespected": false,
+            "name": "commandercool"
+        },
+        "maker2": null,
+        "name": "CozyHosting",
+        "os": "Linux",
+        "ownRank": 2812,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2023-09-02T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 628,
+        "rootBlood": {
+            "blood_difference": "0H 12M 35S",
+            "created_at": "2023-09-02T19:12:35.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "root_owns_count": 18744,
+        "season_id": 2,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.5,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "CozyHosting is an easy-difficulty Linux machine that features a  `Spring Boot` application. The application has the `Actuator` endpoint enabled. Enumerating the endpoint leads to the discovery of a user&amp;#039;s session cookie, leading to authenticated access to the main dashboard. The application is vulnerable to command injection, which is leveraged to gain a reverse shell on the remote machine. Enumerating the application&amp;#039;s `JAR` file, hardcoded credentials are discovered and used to log into the local database. The database contains a hashed password, which once cracked is used to log into the machine as the user `josh`. The user is allowed to run `ssh` as `root`, which is leveraged to fully escalate privileges.",
+        "userBlood": {
+            "blood_difference": "0H 11M 50S",
+            "created_at": "2023-09-02T19:11:50.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 18910
+    }
+}

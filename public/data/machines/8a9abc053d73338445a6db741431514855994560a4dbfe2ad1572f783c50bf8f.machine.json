@@ -1,0 +1,400 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/49/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 49,
+                "logo": "https://academy.hackthebox.com/storage/modules/49/logo.png",
+                "name": "Windows Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/49"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/116/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 116,
+                "logo": "https://academy.hackthebox.com/storage/modules/116/logo.png",
+                "name": "Attacking Common Services",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/116"
+            },
+            {
+                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 112,
+                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+                "name": "Footprinting",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/112"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/74/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 74,
+                "logo": "https://academy.hackthebox.com/storage/modules/74/logo.png",
+                "name": "Introduction to Active Directory",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/74"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/143/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 143,
+                "logo": "https://academy.hackthebox.com/storage/modules/143/logo.png",
+                "name": "Active Directory Enumeration & Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/143"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/84/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 84,
+                "logo": "https://academy.hackthebox.com/storage/modules/84/logo.png",
+                "name": "Using CrackMapExec",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/84"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/69/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 69,
+                "logo": "https://academy.hackthebox.com/storage/modules/69/logo.png",
+                "name": "Active Directory BloodHound",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/69"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/25/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 25,
+                "logo": "https://academy.hackthebox.com/storage/modules/25/logo.png",
+                "name": "Kerberos Attacks",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/25"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/219/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 219,
+                "logo": "https://academy.hackthebox.com/storage/modules/219/logo.png",
+                "name": "DACL Attacks I",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/219"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/255/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 255,
+                "logo": "https://academy.hackthebox.com/storage/modules/255/logo.png",
+                "name": "DACL Attacks II",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/255"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 158,
+                "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
+                "name": "Pivoting, Tunneling, and Port Forwarding",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/158"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/67/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 67,
+                "logo": "https://academy.hackthebox.com/storage/modules/67/logo.png",
+                "name": "Windows Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/67"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "6D 16H 37M",
+        "authUserFirstUserTime": "6D 16H 37M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/5c9c46ad001394e992f1c7b830ee77e5.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Hard",
+        "feedbackForChart": {
+            "counterBitHard": 399,
+            "counterBrainFuck": 134,
+            "counterCake": 66,
+            "counterEasy": 66,
+            "counterExHard": 182,
+            "counterHard": 784,
+            "counterMedium": 322,
+            "counterTooEasy": 210,
+            "counterTooHard": 539,
+            "counterVeryEasy": 15
+        },
+        "free": false,
+        "has_changelog": true,
+        "id": 682,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-07-26 11:37:35",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/ba486e2e-916b-4cc0-9ebb-53e7bacebc71-avatar.png",
+            "id": 962022,
+            "isRespected": false,
+            "name": "EmSec",
+            "profile_url": "https://app.hackthebox.com/profile/962022"
+        },
+        "maker2": {
+            "avatar": null,
+            "id": 168546,
+            "isRespected": false,
+            "name": "ctrlzero"
+        },
+        "name": "Mirage",
+        "os": "Windows",
+        "ownRank": 1228,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-07-19T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 143,
+        "rootBlood": {
+            "blood_difference": "3H 37M 34S",
+            "created_at": "2025-07-19T22:37:34.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/ad690167-3abb-4820-b97f-ff0d72e5bfc7-avatar.png",
+                "id": 267436,
+                "name": "Embargo"
+            }
+        },
+        "root_owns_count": 2006,
+        "season_id": 8,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.2,
+        "start_mode": "spawn",
+        "static_points": 40,
+        "switchServerWarning": null,
+        "synopsis": "`Mirage` is a hard difficulty Windows machine that starts with an unauthenticated NFS share, enabling the attacker to download sensitive penetration test reports. The attacker then discovers that the domain&#039;s NATS server&#039;s DNS record has been automatically removed from the DNS Server, and the DNS Server is configured to allow insecure DNS updates, enabling the attacker to add a DNS A record and capture all NATS server-client communication on its rogue NATS server. The attacker then discovers streams on the NATS server, which is running on the Domain Controller, leaking credentials for the `DAVID.JJACKSON` user account. The newly compromised user is used to request a Service Ticket for the `NATHAN.AADAM` Kerberoastable user and to crack the hashes locally. After establishing a WinRM session on the Domain Controller, the attacker discovers that the `MARK.BBOND` user is also logged in to the Domain Controller at the same time and performs a cross-session NET-NTLMV2 hash leak. The user being a member of the `IT SUPPORT` group enables, modifies logon hours, and changes the password for the `JAVIER.The MMARSHALL` user account was compromised to read the gMSA password for the `MIRAGE-SERVICES$` service account. The service account has privileges to write the Public-Information property set for the `MARK.BBOND`. The Certificate Authority is configured to allow UPN mapping, and Certificate Binding is set to Compatibility (not Full Enforcement), allowing Attackers to perform the `ESC10` attack and gain privileges to perform a DCSync attack, thereby obtaining Domain Admins.",
+        "userBlood": {
+            "blood_difference": "0H 50M 27S",
+            "created_at": "2025-07-19T19:50:27.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/b9ef782f-d890-40fc-bf89-20d78e9e719a-avatar.png",
+                "id": 1129266,
+                "name": "Vz0n"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 2468
+    }
+}

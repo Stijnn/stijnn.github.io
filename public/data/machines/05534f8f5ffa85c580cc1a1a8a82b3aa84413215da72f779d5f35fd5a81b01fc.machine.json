@@ -1,0 +1,234 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 48,
+                "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
+                "name": "Whitebox Pentesting 101: Command Injection",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/48"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 109,
+                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+                "name": "Command Injections",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/109"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/21/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 21,
+                "logo": "https://academy.hackthebox.com/storage/modules/21/logo.png",
+                "name": "Introduction to Bash Scripting",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/21"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 77,
+                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+                "name": "Getting Started",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/77"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/110/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 110,
+                "logo": "https://academy.hackthebox.com/storage/modules/110/logo.png",
+                "name": "Using Web Proxies",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/110"
+            }
+        ],
+        "active": true,
+        "authUserFirstRootTime": "1D 15H 55M",
+        "authUserFirstUserTime": "1D 15H 49M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/52e97c6ca888644478ddcadfcd9f8be5.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 593,
+            "counterBrainFuck": 118,
+            "counterCake": 1102,
+            "counterEasy": 5426,
+            "counterExHard": 33,
+            "counterHard": 357,
+            "counterMedium": 2175,
+            "counterTooEasy": 3636,
+            "counterTooHard": 98,
+            "counterVeryEasy": 2107
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 500,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2022-10-10 10:55:15",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/388cb882-3d05-4821-9da1-a8250c28a054-avatar.png",
+            "id": 85231,
+            "isRespected": false,
+            "name": "slartibartfast"
+        },
+        "maker2": null,
+        "name": "Photobomb",
+        "os": "Linux",
+        "ownRank": 601,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2022-10-08T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 393,
+        "rootBlood": {
+            "blood_difference": "0H 9M 6S",
+            "created_at": "2022-10-08T19:09:06.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/ce10b005-0c53-4e80-a099-180d297327c7-avatar.png",
+                "id": 247178,
+                "name": "onurshin"
+            }
+        },
+        "root_owns_count": 14970,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.2,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "Photobomb is an easy Linux machine where plaintext credentials are used to access an internal web application with a `Download` functionality that is vulnerable to a blind command injection. Once a foothold as the machine's main user is established, a poorly configured shell script that references binaries without their full paths is leveraged to obtain escalated privileges, as it can be ran with `sudo`.",
+        "userBlood": {
+            "blood_difference": "0H 4M 55S",
+            "created_at": "2022-10-08T19:04:55.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/b8c2385e-784d-45c0-becd-dbd7f5bcbd6f-avatar.png",
+                "id": 357237,
+                "name": "Sm1l3z"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 16012
+    }
+}

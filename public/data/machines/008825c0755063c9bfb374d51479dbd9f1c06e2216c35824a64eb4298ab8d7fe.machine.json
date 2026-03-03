@@ -1,0 +1,175 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-f0bb-4609-a76d-77473b895c3e.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 145,
+                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-f0bb-4609-a76d-77473b895c3e.png",
+                "name": "Server-side Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/145"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 109,
+                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+                "name": "Command Injections",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/109"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "8D 18H 35M",
+        "authUserFirstUserTime": "8D 18H 32M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/1ea2980b9dc2d11cf6a3f82f10ba8702.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 501,
+            "counterBrainFuck": 138,
+            "counterCake": 3782,
+            "counterEasy": 10680,
+            "counterExHard": 34,
+            "counterHard": 292,
+            "counterMedium": 1624,
+            "counterTooEasy": 5121,
+            "counterTooHard": 65,
+            "counterVeryEasy": 4518
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 551,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2023-07-17 13:35:22",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/dc3f3ae7-52e4-4f3f-8cb4-bfc6c0f21378-avatar.png",
+            "id": 201596,
+            "isRespected": false,
+            "name": "sau123",
+            "profile_url": "https://app.hackthebox.com/profile/201596"
+        },
+        "maker2": null,
+        "name": "Sau",
+        "os": "Linux",
+        "ownRank": 2820,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2023-07-08T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 823,
+        "rootBlood": {
+            "blood_difference": "0H 11M 40S",
+            "created_at": "2023-07-08T19:11:40.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "root_owns_count": 24675,
+        "season_id": 2,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.6,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "`Sau` is an Easy Difficulty Linux machine that features a  `Request Baskets` instance that is vulnerable to Server-Side Request Forgery (SSRF) via  `[CVE-2023-27163](https://nvd.nist.gov/vuln/detail/CVE-2023-27163)`. Leveraging the vulnerability we are to gain access to a `Maltrail` instance that is vulnerable to Unauthenticated OS Command Injection, which allows us to gain a reverse shell on the machine as `puma`. A `sudo` misconfiguration is then exploited to gain a `root` shell.",
+        "userBlood": {
+            "blood_difference": "0H 8M 39S",
+            "created_at": "2023-07-08T19:08:39.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/b12d27de-77f4-493c-9f69-a7eb60247a0e-avatar.png",
+                "id": 114435,
+                "name": "celesian"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 25381
+    }
+}

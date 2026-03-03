@@ -1,0 +1,93 @@
+{
+    "info": {
+        "academy_modules": [],
+        "active": true,
+        "authUserFirstRootTime": "18H 31M 9S",
+        "authUserFirstUserTime": "18H 31M 3S",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/75c168f01f04e5f256838733b77f13ec.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 502,
+            "counterBrainFuck": 147,
+            "counterCake": 2759,
+            "counterEasy": 8198,
+            "counterExHard": 21,
+            "counterHard": 321,
+            "counterMedium": 1377,
+            "counterTooEasy": 4121,
+            "counterTooHard": 79,
+            "counterVeryEasy": 3206
+        },
+        "free": true,
+        "has_changelog": false,
+        "id": 736,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-09-21 13:31:09",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/99e82160-7ec1-4db1-87dc-6a84d677569c-avatar.png",
+            "id": 17571,
+            "isRespected": false,
+            "name": "dakkmaddy"
+        },
+        "maker2": null,
+        "name": "Expressway",
+        "os": "Linux",
+        "ownRank": 1536,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 20,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-09-20T19:00:00.000Z",
+        "requiredSubscription": null,
+        "retired": false,
+        "reviews_count": 929,
+        "rootBlood": {
+            "blood_difference": "0H 15M 30S",
+            "created_at": "2025-09-20T19:15:30.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/9353f839-0be2-4c3b-b80c-f27621466288-avatar.png",
+                "id": 1672990,
+                "name": "D4rKaCe"
+            }
+        },
+        "root_owns_count": 18989,
+        "season_id": 9,
+        "show_go_vip": false,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.1,
+        "start_mode": "join",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": null,
+        "userBlood": {
+            "blood_difference": "0H 7M 26S",
+            "created_at": "2025-09-20T19:07:26.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/d74beb59-d339-466e-b08b-743206ee9314-avatar.png",
+                "id": 1689134,
+                "name": "VXXDXX"
+            }
+        },
+        "user_can_review": false,
+        "user_owns_count": 19959
+    }
+}

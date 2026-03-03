@@ -1,0 +1,295 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/292/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 292,
+                "logo": "https://academy.hackthebox.com/storage/modules/292/logo.png",
+                "name": "Applications of AI in InfoSec",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/292"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/315/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 315,
+                "logo": "https://academy.hackthebox.com/storage/modules/315/logo.png",
+                "name": "Attacking AI - Application and System",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/315"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 88,
+                "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
+                "name": "Introduction to Python 3",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/88"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 115,
+                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+                "name": "Shells & Payloads",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/115"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 33,
+                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+                "name": "SQL Injection Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/33"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 158,
+                "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
+                "name": "Pivoting, Tunneling, and Port Forwarding",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/158"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "1D 20H 51M",
+        "authUserFirstUserTime": "1D 20H 51M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/e6633d6c2b1d824c3756eb21aeed7590.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 490,
+            "counterBrainFuck": 116,
+            "counterCake": 829,
+            "counterEasy": 3765,
+            "counterExHard": 29,
+            "counterHard": 371,
+            "counterMedium": 1134,
+            "counterTooEasy": 2792,
+            "counterTooHard": 74,
+            "counterVeryEasy": 1053
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 668,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-06-23 15:51:35",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/a45cd394-1a65-454a-bc49-1fd3981fcf00-avatar.png",
+            "id": 1076236,
+            "isRespected": false,
+            "name": "FisMatHack",
+            "profile_url": "https://app.hackthebox.com/profile/1076236"
+        },
+        "maker2": null,
+        "name": "Artificial",
+        "os": "Linux",
+        "ownRank": 1330,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-06-21T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 393,
+        "rootBlood": {
+            "blood_difference": "0H 23M 28S",
+            "created_at": "2025-06-21T19:23:28.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/8f58f38c-53a9-4f02-b9d3-c27dfdbd100e-avatar.png",
+                "id": 721418,
+                "name": "zer0dave"
+            }
+        },
+        "root_owns_count": 8054,
+        "season_id": 8,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.2,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "`Artificial` is an easy-difficulty Linux machine that showcases exploiting a web application used to run AI models with `Tensorflow` and the `Backrest` web UI by abusing the backup and restore functionalities and the `restic` utility used by the application.",
+        "userBlood": {
+            "blood_difference": "0H 12M 2S",
+            "created_at": "2025-06-21T19:12:02.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/5106f57b-8e24-4238-b682-0bf5f1a7baec-avatar.png",
+                "id": 260094,
+                "name": "NLTE"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 9907
+    }
+}
