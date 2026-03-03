@@ -1,0 +1,315 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 23,
+                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+                "name": "File Inclusion",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/23"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 54,
+                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+                "name": "Attacking Web Applications with Ffuf",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/54"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b5-7909-410d-b7ce-56927e51f72a.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 170,
+                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b5-7909-410d-b7ce-56927e51f72a.png",
+                "name": "Attacking Authentication Mechanisms",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/170"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/75/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 75,
+                "logo": "https://academy.hackthebox.com/storage/modules/75/logo.png",
+                "name": "Introduction to Web Applications",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/75"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/35/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 35,
+                "logo": "https://academy.hackthebox.com/storage/modules/35/logo.png",
+                "name": "Web Requests",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/35"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 33,
+                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+                "name": "SQL Injection Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/33"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "4M 3D 5H",
+        "authUserFirstUserTime": "4M 3D 4H",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/43a4b7b2ba6e11c48b128aa46cddaf49.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Medium",
+        "feedbackForChart": {
+            "counterBitHard": 678,
+            "counterBrainFuck": 51,
+            "counterCake": 133,
+            "counterEasy": 381,
+            "counterExHard": 40,
+            "counterHard": 358,
+            "counterMedium": 1673,
+            "counterTooEasy": 742,
+            "counterTooHard": 121,
+            "counterVeryEasy": 114
+        },
+        "free": false,
+        "has_changelog": true,
+        "id": 398,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2022-02-20 00:20:38",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/6fcbba70-09b8-47e8-a524-79032df3ab0d-avatar.png",
+            "id": 34604,
+            "isRespected": false,
+            "name": "c1sc0",
+            "profile_url": "https://app.hackthebox.com/profile/34604"
+        },
+        "maker2": null,
+        "name": "Devzat",
+        "os": "Linux",
+        "ownRank": 2949,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2021-10-16T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 78,
+        "rootBlood": {
+            "blood_difference": "0H 33M 50S",
+            "created_at": "2021-10-16T19:33:50.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "root_owns_count": 3926,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.7,
+        "start_mode": "spawn",
+        "static_points": 30,
+        "switchServerWarning": null,
+        "synopsis": "Devzat is a medium Linux machine that features a web server and the `Devzat` chat application. Upon enumerating the web server, a new vhost called `pets` can be discovered. The `pets` vhost has a  `.git` directory with listing enabled, providing access to the source code of `pets`. Reviewing the source code, a command injection vulnerability is discovered allowing an attacker to gain a reverse shell as the user `patrick`. Logging to the `Devzat` chat application as `patrick` on the remote machine the chat history between `patrick` and `admin` reveals that `InfluxDB` is installed on the remote system. Enumerating `InfluxDB` it is discovered that the version installed is vulnerable to [CVE-2019-20933](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-20933), an authentication bypass vulnerability. Exploiting the aforementioned vulnerability an attacker is able to dump the contents of `InfluxDB` revealing the password of the user `catherine`. Switching from `patrick` to `catherine` and logging in to the Devzat chat application as `catherine` the chat history between the two reveals that a `dev` application is running on the remote machine and it&amp;amp;#039;s source code is located on the `backups` of `catherine`. Reviewing the source code of the `dev` service, it is revealed that it&amp;amp;#039;s the same Devzat chat application with an extra authenticated command to include files on the chat.  The credentials to perform this action are hard-coded on the source code and the command is vulnerable to LFI. Meaning that `catherine` can login to the `dev` chat, dump the contents of the SSH key of `root` and ultimately gain a shell as `root` on the remote machine using the SSH key.",
+        "userBlood": {
+            "blood_difference": "0H 31M 11S",
+            "created_at": "2021-10-16T19:31:11.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 4135
+    }
+}

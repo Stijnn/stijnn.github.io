@@ -1,0 +1,275 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 20,
+                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+                "name": "Cracking Passwords with Hashcat",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/20"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/57/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 57,
+                "logo": "https://academy.hackthebox.com/storage/modules/57/logo.png",
+                "name": "Login Brute Forcing",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/57"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 77,
+                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+                "name": "Getting Started",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/77"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/113/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 113,
+                "logo": "https://academy.hackthebox.com/storage/modules/113/logo.png",
+                "name": "Attacking Common Applications",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/113"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "3M 18D 4H",
+        "authUserFirstUserTime": "3M 18D 3H",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/c55af6eadd5b60bac831d73c1a951327.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 1542,
+            "counterBrainFuck": 212,
+            "counterCake": 1148,
+            "counterEasy": 5777,
+            "counterExHard": 121,
+            "counterHard": 1031,
+            "counterMedium": 7671,
+            "counterTooEasy": 4924,
+            "counterTooHard": 419,
+            "counterVeryEasy": 2133
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 308,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2021-04-27 23:16:32",
+        "machine_mode": null,
+        "maker": {
+            "avatar": null,
+            "id": 3769,
+            "isRespected": false,
+            "name": "ippsec",
+            "profile_url": "https://app.hackthebox.com/profile/3769"
+        },
+        "maker2": null,
+        "name": "Delivery",
+        "os": "Linux",
+        "ownRank": 9836,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2021-01-09T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 312,
+        "rootBlood": {
+            "blood_difference": "0H 44M 25S",
+            "created_at": "2021-01-09T19:44:25.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/06cf1f0d-e18b-48e6-8bbf-40aa9644adbe-avatar.png",
+                "id": 183082,
+                "name": "Coaran"
+            }
+        },
+        "root_owns_count": 16629,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.6,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "Delivery is an easy difficulty Linux machine that features the support ticketing system osTicket where it is possible by using a technique called TicketTrick, a non-authenticated user to be granted with access to a temporary company email. This &amp;quot;feature&amp;quot; permits the registration at MatterMost and the join of internal team channel. It is revealed through that channel that users have been using same password variant &amp;quot;PleaseSubscribe!&amp;quot; for internal access. In channel it is also disclosed the credentials for the mail user which can give the initial foothold to the system. While enumerating the file system we come across the mattermost configuration file which reveals MySQL database credentials. By having access to the database a password hash can be extracted from Users table and crack it using the &amp;quot;PleaseSubscribe!&amp;quot; pattern. After cracking the hash it is possible to login as user root.",
+        "userBlood": {
+            "blood_difference": "0H 42M 52S",
+            "created_at": "2021-01-09T19:42:52.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/aa2e5194-ffe2-4d2d-b4fb-78120c423862-avatar.png",
+                "id": 52045,
+                "name": "InfoSecJack"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 18443
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "info": {
+        "academy_modules": [],
+        "active": true,
+        "authUserFirstRootTime": "1D 19H 19M",
+        "authUserFirstUserTime": "1D 19H 4M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/5fc0db532017e570ae0daf199e5cd6ac.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Hard",
+        "feedbackForChart": {
+            "counterBitHard": 127,
+            "counterBrainFuck": 82,
+            "counterCake": 26,
+            "counterEasy": 28,
+            "counterExHard": 75,
+            "counterHard": 372,
+            "counterMedium": 120,
+            "counterTooEasy": 58,
+            "counterTooHard": 160,
+            "counterVeryEasy": 4
+        },
+        "free": true,
+        "has_changelog": false,
+        "id": 844,
+        "info_status": "As is common in real life pentests, you will start the Pirate box with credentials for the following account pentest / p3nt3st2025!&",
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2026-03-02 14:19:26",
+        "machine_mode": "seasonal",
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/e995cedf-526e-4878-9790-f442d1d97b4c-avatar.png",
+            "id": 1253217,
+            "isRespected": true,
+            "name": "ruycr4ft",
+            "profile_url": "https://app.hackthebox.com/profile/1253217"
+        },
+        "maker2": null,
+        "name": "Pirate",
+        "os": "Windows",
+        "ownRank": 830,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": false,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 40,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2026-02-28T19:00:00.000Z",
+        "requiredSubscription": null,
+        "retired": false,
+        "reviews_count": 146,
+        "rootBlood": {
+            "blood_difference": "0H 41M 30S",
+            "created_at": "2026-02-28T19:41:30.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/4c2f3bf4-906b-418f-9e80-30329104262b-avatar.png",
+                "id": 647734,
+                "name": "Mojo098"
+            }
+        },
+        "root_owns_count": 1141,
+        "season_id": 13,
+        "show_go_vip": false,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.7,
+        "start_mode": "spawn",
+        "static_points": 40,
+        "switchServerWarning": null,
+        "synopsis": null,
+        "userBlood": {
+            "blood_difference": "0H 30M 33S",
+            "created_at": "2026-02-28T19:30:33.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/165d3dd6-0665-4dbc-b831-8084956083f2-avatar.png",
+                "id": 458607,
+                "name": "Pyp"
+            }
+        },
+        "user_can_review": false,
+        "user_owns_count": 1206
+    }
+}

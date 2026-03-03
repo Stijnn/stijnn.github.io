@@ -1,0 +1,94 @@
+{
+    "info": {
+        "academy_modules": [],
+        "active": true,
+        "authUserFirstRootTime": "4D 4H 34M",
+        "authUserFirstUserTime": "4D 4H 22M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/9ad17eb4ab494c5eaa0336eee0a8254d.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": true,
+        "difficultyText": "Hard",
+        "feedbackForChart": {
+            "counterBitHard": 326,
+            "counterBrainFuck": 94,
+            "counterCake": 76,
+            "counterEasy": 140,
+            "counterExHard": 98,
+            "counterHard": 784,
+            "counterMedium": 276,
+            "counterTooEasy": 162,
+            "counterTooHard": 330,
+            "counterVeryEasy": 16
+        },
+        "free": true,
+        "has_changelog": true,
+        "id": 703,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-09-03 23:34:35",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/a3297883-7e2d-4458-a1a2-0b1c21795beb-avatar.png",
+            "id": 1187088,
+            "isRespected": false,
+            "name": "sl1de",
+            "profile_url": "https://app.hackthebox.com/profile/1187088"
+        },
+        "maker2": null,
+        "name": "Guardian",
+        "os": "Linux",
+        "ownRank": 496,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-08-30T19:00:00.000Z",
+        "requiredSubscription": null,
+        "retired": true,
+        "reviews_count": 171,
+        "rootBlood": {
+            "blood_difference": "2H 38M 57S",
+            "created_at": "2025-08-30T21:38:57.000Z",
+            "user": {
+                "avatar": null,
+                "id": 1138532,
+                "name": "Anvith"
+            }
+        },
+        "root_owns_count": 1983,
+        "season_id": null,
+        "show_go_vip": false,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.8,
+        "start_mode": "join",
+        "static_points": 40,
+        "switchServerWarning": null,
+        "synopsis": "`Guardian` is a hard difficulty Linux machine that starts with a web service redirecting to a university-themed site containing multiple subdomains, including a Gitea instance. Using default student credentials, accessing the student portal reveals an IDOR vulnerability in the chat feature, exposing admin messages and Jamil\u2019s Gitea password. After accessing Jamil\u2019s Gitea, the source code discloses a vulnerable PHPSpreadsheet version exploitable via XSS. A crafted Excel file is used to hijack a lecturer\u2019s (Sammy Treat) session, leading to the discovery of a CSRF vulnerability in the admin panel that allows the creation of a new admin account. With admin access, a restricted PHP filter-based LFI is exploited via a modified filter-chain technique to achieve remote code execution. Post-exploitation shows that Jamil can run a Python script as the user Mark. That script can be modified to inject and execute a reverse shell payload, granting access as Mark. Mark can run `safeapache2ctl` as `root`, a restricted wrapper for `apache2ctl` that only permits configuration files from `/home/mark/confs`. Although symlinks are blocked via a realpath check, this restriction is bypassed by using Apache\u2019s Include directive to reference a symlink within the allowed directory pointing to sensitive files. When executed, this leak protected data such as the root hash or root flag, ultimately enabling full root privilege escalation.",
+        "userBlood": {
+            "blood_difference": "2H 26M 55S",
+            "created_at": "2025-08-30T21:26:55.000Z",
+            "user": {
+                "avatar": null,
+                "id": 1138532,
+                "name": "Anvith"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 2154
+    }
+}

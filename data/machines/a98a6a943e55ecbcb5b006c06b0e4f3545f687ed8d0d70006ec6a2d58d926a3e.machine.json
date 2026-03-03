@@ -1,0 +1,93 @@
+{
+    "info": {
+        "academy_modules": [],
+        "active": true,
+        "authUserFirstRootTime": "6D 1H 29M",
+        "authUserFirstUserTime": "5D 19H 13M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/e311c1459cd3dce5f29dc4de889cbb8a.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Insane",
+        "feedbackForChart": {
+            "counterBitHard": 26,
+            "counterBrainFuck": 1233,
+            "counterCake": 78,
+            "counterEasy": 15,
+            "counterExHard": 270,
+            "counterHard": 113,
+            "counterMedium": 24,
+            "counterTooEasy": 14,
+            "counterTooHard": 160,
+            "counterVeryEasy": 6
+        },
+        "free": true,
+        "has_changelog": true,
+        "id": 778,
+        "info_status": "The root flag can be found in the non-default location, C:\\Users\\Admin\\Desktop.",
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-10-24 20:29:26",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/99bc47a3-dbb0-43e8-becb-4b6c171a6b9e-avatar.png",
+            "id": 1527613,
+            "isRespected": false,
+            "name": "birkk"
+        },
+        "maker2": null,
+        "name": "Hercules",
+        "os": "Windows",
+        "ownRank": 887,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 50,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-10-18T19:00:00.000Z",
+        "requiredSubscription": null,
+        "retired": false,
+        "reviews_count": 119,
+        "rootBlood": {
+            "blood_difference": "17H 50M 59S",
+            "created_at": "2025-10-19T12:50:59.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/5106f57b-8e24-4238-b682-0bf5f1a7baec-avatar.png",
+                "id": 260094,
+                "name": "NLTE"
+            }
+        },
+        "root_owns_count": 1372,
+        "season_id": 9,
+        "show_go_vip": false,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.7,
+        "start_mode": "join",
+        "static_points": 50,
+        "switchServerWarning": null,
+        "synopsis": null,
+        "userBlood": {
+            "blood_difference": "11H 42M 22S",
+            "created_at": "2025-10-19T06:42:22.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/6c61dff7-38bc-4051-8b79-cada79f8da76-avatar.png",
+                "id": 499710,
+                "name": "f69"
+            }
+        },
+        "user_can_review": false,
+        "user_owns_count": 1545
+    }
+}

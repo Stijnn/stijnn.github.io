@@ -1,0 +1,234 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 20,
+                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+                "name": "Cracking Passwords with Hashcat",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/20"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 33,
+                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+                "name": "SQL Injection Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/33"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/231/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 231,
+                "logo": "https://academy.hackthebox.com/storage/modules/231/logo.png",
+                "name": "Modern Web Exploitation Techniques",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/231"
+            },
+            {
+                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-f0bb-4609-a76d-77473b895c3e.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 145,
+                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-f0bb-4609-a76d-77473b895c3e.png",
+                "name": "Server-side Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/145"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/58/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 58,
+                "logo": "https://academy.hackthebox.com/storage/modules/58/logo.png",
+                "name": "SQLMap Essentials",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/58"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "6D 19H 11M",
+        "authUserFirstUserTime": "6D 19H 11M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/28917783403e0876de983cac240b39e9.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Medium",
+        "feedbackForChart": {
+            "counterBitHard": 442,
+            "counterBrainFuck": 67,
+            "counterCake": 62,
+            "counterEasy": 133,
+            "counterExHard": 52,
+            "counterHard": 353,
+            "counterMedium": 652,
+            "counterTooEasy": 273,
+            "counterTooHard": 138,
+            "counterVeryEasy": 65
+        },
+        "free": false,
+        "has_changelog": true,
+        "id": 491,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": true,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2022-08-27 14:11:11",
+        "machine_mode": null,
+        "maker": {
+            "avatar": null,
+            "id": 476556,
+            "isRespected": false,
+            "name": "irogir"
+        },
+        "maker2": null,
+        "name": "Health",
+        "os": "Linux",
+        "ownRank": 396,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2022-08-20T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 105,
+        "rootBlood": {
+            "blood_difference": "1H 57M 33S",
+            "created_at": "2022-08-20T20:57:33.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/405b7f6c-c5fc-4533-ac3f-53508ff9b429-avatar.png",
+                "id": 87804,
+                "name": "jazzpizazz"
+            }
+        },
+        "root_owns_count": 2110,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 3.8,
+        "start_mode": "spawn",
+        "static_points": 30,
+        "switchServerWarning": null,
+        "synopsis": "Health is a medium Linux machine that features an SSRF vulnerability on the main webpage that can be exploited to access services that are available only on localhost. More specifically, a Gogs instance is accessible only through localhost and this specific version is vulnerable to an SQL injection attack. Due to the way that an attacker can interact with the Gogs instance the best approach in this scenario is to replicate the remote environment by installing the same Gogs version on a local machine and then using automated tools to produce a valid payload. After retrieving the hashed password of the user `susanne` an attacker is able to crack the hash and reveal the plain text password of that user. The same credentials can be used to authenticate to the remote machine using SSH. Privilege escalation relies on cron jobs that are running under the user `root`. These cron jobs are related to the functionality of the main web application and process unfiltered data from a database. Thus, an attacker is able to inject a malicious task inside the database and exfiltrate the SSH key file of the user `root`, thus, allowing him to gain a root session on the remote machine.",
+        "userBlood": {
+            "blood_difference": "1H 48M 43S",
+            "created_at": "2022-08-20T20:48:43.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/405b7f6c-c5fc-4533-ac3f-53508ff9b429-avatar.png",
+                "id": 87804,
+                "name": "jazzpizazz"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 2316
+    }
+}

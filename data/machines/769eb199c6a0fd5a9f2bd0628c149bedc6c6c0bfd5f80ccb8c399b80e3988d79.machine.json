@@ -1,0 +1,275 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/103/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 103,
+                "logo": "https://academy.hackthebox.com/storage/modules/103/logo.png",
+                "name": "Cross-Site Scripting (XSS)",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/103"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/110/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 110,
+                "logo": "https://academy.hackthebox.com/storage/modules/110/logo.png",
+                "name": "Using Web Proxies",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/110"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 23,
+                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+                "name": "File Inclusion",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/23"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 88,
+                "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
+                "name": "Introduction to Python 3",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/88"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 115,
+                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+                "name": "Shells & Payloads",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/115"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "1D 19H 18M",
+        "authUserFirstUserTime": "1D 19H 11M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/662ccbe3935d62aee031d620014adac4.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Medium",
+        "feedbackForChart": {
+            "counterBitHard": 1101,
+            "counterBrainFuck": 104,
+            "counterCake": 326,
+            "counterEasy": 1270,
+            "counterExHard": 47,
+            "counterHard": 687,
+            "counterMedium": 1878,
+            "counterTooEasy": 1432,
+            "counterTooHard": 166,
+            "counterVeryEasy": 338
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 751,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-09-29 14:18:30",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/9857dbd1-f28b-40e9-8a26-08ae3105328c-avatar.png",
+            "id": 2320711,
+            "isRespected": false,
+            "name": "Nab6eel",
+            "profile_url": "https://app.hackthebox.com/profile/2320711"
+        },
+        "maker2": null,
+        "name": "Imagery",
+        "os": "Linux",
+        "ownRank": 1386,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-09-27T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 390,
+        "rootBlood": {
+            "blood_difference": "0H 46M 44S",
+            "created_at": "2025-09-27T19:46:44.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/5106f57b-8e24-4238-b682-0bf5f1a7baec-avatar.png",
+                "id": 260094,
+                "name": "NLTE"
+            }
+        },
+        "root_owns_count": 6096,
+        "season_id": 9,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.3,
+        "start_mode": "spawn",
+        "static_points": 30,
+        "switchServerWarning": null,
+        "synopsis": "`Imagery` is a medium-difficulty Linux machine that involves gaining admin access via exploiting a blind XSS. With admin privileges, the attacker exploits arbitrary file read to read sensitive files and source code. By reading the web app\u2019s source code, the attacker discovers a feature that allows them to modify/transform an image, thereby making it vulnerable to remote code execution. After gaining an initial foothold, the attacker finds a backup file encrypted with `pyAesCrypt`, which leaks credentials for the `mark` user account. The `mark` user account is allowed to execute a custom Python-written `Charcol` app as root. The attacker manages to reset the master password, create a cron job via the `Charcol` app, and obtain command execution as the `root` user.",
+        "userBlood": {
+            "blood_difference": "0H 38M 0S",
+            "created_at": "2025-09-27T19:38:00.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/5106f57b-8e24-4238-b682-0bf5f1a7baec-avatar.png",
+                "id": 260094,
+                "name": "NLTE"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 6252
+    }
+}

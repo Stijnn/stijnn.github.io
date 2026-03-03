@@ -1,0 +1,255 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/75/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 75,
+                "logo": "https://academy.hackthebox.com/storage/modules/75/logo.png",
+                "name": "Introduction to Web Applications",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/75"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 77,
+                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+                "name": "Getting Started",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/77"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 115,
+                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+                "name": "Shells & Payloads",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/115"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 33,
+                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+                "name": "SQL Injection Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/33"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "2D 18H 47M",
+        "authUserFirstUserTime": "2D 18H 47M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/b1096fc86df3fb6035baad7f599094be.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 593,
+            "counterBrainFuck": 133,
+            "counterCake": 686,
+            "counterEasy": 3127,
+            "counterExHard": 29,
+            "counterHard": 398,
+            "counterMedium": 1444,
+            "counterTooEasy": 3256,
+            "counterTooHard": 105,
+            "counterVeryEasy": 864
+        },
+        "free": false,
+        "has_changelog": true,
+        "id": 672,
+        "info_status": "As is common in real life pentests, you will start the Outbound box with credentials for the following account tyler / LhKL1o9Nm3X2",
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-07-15 13:47:22",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/0596fcd1-b6bb-4ddb-8bd0-e4cb73e30236-avatar.png",
+            "id": 114053,
+            "isRespected": false,
+            "name": "TheCyberGeek",
+            "profile_url": "https://app.hackthebox.com/profile/114053"
+        },
+        "maker2": null,
+        "name": "Outbound",
+        "os": "Linux",
+        "ownRank": 1731,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-07-12T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 390,
+        "rootBlood": {
+            "blood_difference": "0H 47M 17S",
+            "created_at": "2025-07-12T19:47:17.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/9e3acd26-268a-4e59-b2be-4bbf94403c9d-avatar.png",
+                "id": 463126,
+                "name": "manesec"
+            }
+        },
+        "root_owns_count": 8865,
+        "season_id": 8,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 3.7,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "`Outbound` is an easy-difficulty Linux machine with provided assumed breach credentials. The credentials provide access to a `Roundcube` instance, where the user can enumerate the version and utilize [CVE-2025-49113](https://nvd.nist.gov/vuln/detail/CVE-2025-49113), which demonstrates post-authenticated remote code execution via PHP object deserialization. After initial access to the target, we enumerate the database and find a session for the Jacob user, which, when base64 decoded, provides an encrypted password. Using an internal tool called `decrypt.sh`, we can extract the plaintext value of the password, which allows access to Roundcube as Jacob. Jacob has two messages in his inbox: one provides him with a new, updated password for the system, and another informs him that they have been granted `sudo` privileges to monitor system resources with a utility called `below` which is vulnerable to [CVE-2025-27591](https://nvd.nist.gov/vuln/detail/CVE-2025-27591) that is a flaw that creates logs within the `/var/log/below` directory with excessive permissions allowing attackers to perform symlink attacks under certain conditions. We symlink `/etc/passwd` to the `error_root.log` file and write our payload to the log file via parameter injection, thereby creating a new user with a UID of the root user.",
+        "userBlood": {
+            "blood_difference": "0H 21M 55S",
+            "created_at": "2025-07-12T19:21:55.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/06cf1f0d-e18b-48e6-8bbf-40aa9644adbe-avatar.png",
+                "id": 183082,
+                "name": "Coaran"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 9694
+    }
+}

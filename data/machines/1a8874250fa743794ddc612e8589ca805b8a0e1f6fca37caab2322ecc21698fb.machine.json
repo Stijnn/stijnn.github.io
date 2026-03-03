@@ -1,0 +1,395 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/17/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 17,
+                "logo": "https://academy.hackthebox.com/storage/modules/17/logo.png",
+                "name": "Hacking WordPress",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/17"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 20,
+                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+                "name": "Cracking Passwords with Hashcat",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/20"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 23,
+                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+                "name": "File Inclusion",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/23"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 54,
+                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+                "name": "Attacking Web Applications with Ffuf",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/54"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/57/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 57,
+                "logo": "https://academy.hackthebox.com/storage/modules/57/logo.png",
+                "name": "Login Brute Forcing",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/57"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/134/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 134,
+                "logo": "https://academy.hackthebox.com/storage/modules/134/logo.png",
+                "name": "Web Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/134"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/136/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 136,
+                "logo": "https://academy.hackthebox.com/storage/modules/136/logo.png",
+                "name": "File Upload Attacks",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/136"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 147,
+                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+                "name": "Password Attacks",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/147"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/34/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 34,
+                "logo": "https://academy.hackthebox.com/storage/modules/34/logo.png",
+                "name": "Introduction to Networking",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/34"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/110/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 110,
+                "logo": "https://academy.hackthebox.com/storage/modules/110/logo.png",
+                "name": "Using Web Proxies",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/110"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 115,
+                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+                "name": "Shells & Payloads",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/115"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/24/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 24,
+                "logo": "https://academy.hackthebox.com/storage/modules/24/logo.png",
+                "name": "File Transfers",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/24"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "1M 4D 19H",
+        "authUserFirstUserTime": "1M 4D 19H",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/81e0e2faf89367bccc035b3a73313245.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Hard",
+        "feedbackForChart": {
+            "counterBitHard": 156,
+            "counterBrainFuck": 19,
+            "counterCake": 17,
+            "counterEasy": 45,
+            "counterExHard": 19,
+            "counterHard": 182,
+            "counterMedium": 231,
+            "counterTooEasy": 87,
+            "counterTooHard": 83,
+            "counterVeryEasy": 15
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 485,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2022-09-11 14:30:36",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/5e058682-1fb0-400c-93ed-e69613340e0f-avatar.png",
+            "id": 389926,
+            "isRespected": false,
+            "name": "kavigihan",
+            "profile_url": "https://app.hackthebox.com/profile/389926"
+        },
+        "maker2": null,
+        "name": "Moderators",
+        "os": "Linux",
+        "ownRank": 350,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2022-08-06T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 60,
+        "rootBlood": {
+            "blood_difference": "2H 54M 23S",
+            "created_at": "2022-08-06T21:54:23.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+                "id": 139466,
+                "name": "szymex73"
+            }
+        },
+        "root_owns_count": 750,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 2.4,
+        "start_mode": "spawn",
+        "static_points": 40,
+        "switchServerWarning": null,
+        "synopsis": "Moderators is a hard Linux machine that features a blog, which holds security reports. Through Insecure Direct Object Reference (IDOR) undisclosed reports can be found, which lead to a log page where it is possible to upload PDF files. Using basic filter bypasses it&amp;amp;#039;s possible to upload a PHP shell and gain access as `www-data`. A WordPress site can then be found running internally on port 8080. The site contains two plugins, `brandfolder` and `password-manager`, the former of which has a Local File Inclusion vulnerability, exploitation of which leads to a shell as the `lexi` user. An SSH key can be found in the WordPress database, which needs to be cracked from the `password-manager` plugin. Modifying said plugin allows for the SSH key to be decrypted, yielding access to a second user called `john`. In the second user&amp;amp;#039;s home folder there is a Virtual Disk Image (.vdi) file, which is encrypted. Using a `.vbox` password cracker the password can be recovered. On the disk there is a LUKS encrypted file system which can also be brute forced by using a bash script. Once decrypted, the file system contains scripts, one of which holds the password to the second user. The password can be used to run any command with sudo.",
+        "userBlood": {
+            "blood_difference": "1H 8M 23S",
+            "created_at": "2022-08-06T20:08:23.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/a972ef11-f62a-4e2e-8b27-30c35caf248f-avatar.png",
+                "id": 388108,
+                "name": "htbas9du"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 879
+    }
+}

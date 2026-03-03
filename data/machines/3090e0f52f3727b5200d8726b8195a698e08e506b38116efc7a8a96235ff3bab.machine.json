@@ -1,0 +1,274 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 18,
+                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+                "name": "Linux Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/18"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/75/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 75,
+                "logo": "https://academy.hackthebox.com/storage/modules/75/logo.png",
+                "name": "Introduction to Web Applications",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/75"
+            },
+            {
+                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 280,
+                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+                "name": "Web Fuzzing",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/280"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/188/avatar.png",
+                "difficulty": {
+                    "color": "danger",
+                    "id": 9,
+                    "level": 9,
+                    "text": "Hard",
+                    "title": "Hard"
+                },
+                "id": 188,
+                "logo": "https://academy.hackthebox.com/storage/modules/188/logo.png",
+                "name": "Advanced SQL Injections",
+                "tier": {
+                    "color": "primary",
+                    "id": 4,
+                    "name": "Tier III",
+                    "number": 3
+                },
+                "url": "https://academy.hackthebox.com/module/details/188"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 51,
+                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+                "name": "Linux Privilege Escalation",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/51"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/21/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 21,
+                "logo": "https://academy.hackthebox.com/storage/modules/21/logo.png",
+                "name": "Introduction to Bash Scripting",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/21"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 115,
+                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+                "name": "Shells & Payloads",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/115"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/39/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 39,
+                "logo": "https://academy.hackthebox.com/storage/modules/39/logo.png",
+                "name": "Using the Metasploit Framework",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/39"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "3M 25D 20H",
+        "authUserFirstUserTime": "3M 25D 20H",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/721477107c34105c91220b678c1f1ec6.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Hard",
+        "feedbackForChart": {
+            "counterBitHard": 473,
+            "counterBrainFuck": 53,
+            "counterCake": 60,
+            "counterEasy": 123,
+            "counterExHard": 63,
+            "counterHard": 739,
+            "counterMedium": 462,
+            "counterTooEasy": 245,
+            "counterTooHard": 233,
+            "counterVeryEasy": 22
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 658,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2025-08-22 15:10:37",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/38777baf-ccb9-4783-b658-240f80906189-avatar.png",
+            "id": 414823,
+            "isRespected": false,
+            "name": "Spectra199"
+        },
+        "maker2": null,
+        "name": "Eureka",
+        "os": "Linux",
+        "ownRank": 1843,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2025-04-26T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 90,
+        "rootBlood": {
+            "blood_difference": "1H 14M 54S",
+            "created_at": "2025-04-26T20:14:54.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+                "id": 77141,
+                "name": "jkr"
+            }
+        },
+        "root_owns_count": 2075,
+        "season_id": null,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.4,
+        "start_mode": "spawn",
+        "static_points": 40,
+        "switchServerWarning": null,
+        "synopsis": "`Eureka` is a hard-difficulty Linux machine centered on `Spring Boot` microservices and service discovery misconfigurations. Initial access is gained by exploiting an exposed `/actuator/heapdump` endpoint on the `Furni` web application, retrieving sensitive credentials from the memory snapshot. With SSH access, deeper enumeration reveals a microservice architecture where `Furni` delegates authentication to a user-management-service, both orchestrated through a Spring Cloud Gateway and registered in Eureka. The attacker abuses Eureka\u2019s insecure registration to introduce a malicious fake `USER-MANAGEMENT-SERVICE`, tricking the gateway into routing real login traffic and capturing valid credentials. Privilege escalation is achieved by analyzing a root-run log analysis script, which parses HTTP status codes unsafely. By injecting a crafted payload into application.log, arbitrary command execution as root is obtained, ultimately leading to complete system compromise.",
+        "userBlood": {
+            "blood_difference": "0H 53M 37S",
+            "created_at": "2025-04-26T19:53:37.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/a5d6b9bb-39b5-41bd-a87b-3fd681c27f66-avatar.png",
+                "id": 9267,
+                "name": "snowscan"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 2211
+    }
+}

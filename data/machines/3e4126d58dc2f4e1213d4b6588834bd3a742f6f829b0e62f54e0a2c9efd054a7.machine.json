@@ -1,0 +1,215 @@
+{
+    "info": {
+        "academy_modules": [
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 33,
+                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+                "name": "SQL Injection Fundamentals",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/33"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 77,
+                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+                "name": "Getting Started",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/77"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/35/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 1,
+                    "level": 1,
+                    "text": "Fundamental",
+                    "title": "Fundamental"
+                },
+                "id": 35,
+                "logo": "https://academy.hackthebox.com/storage/modules/35/logo.png",
+                "name": "Web Requests",
+                "tier": {
+                    "color": "dark",
+                    "id": 1,
+                    "name": "Tier 0",
+                    "number": 0
+                },
+                "url": "https://academy.hackthebox.com/module/details/35"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
+                "difficulty": {
+                    "color": "warning",
+                    "id": 6,
+                    "level": 6,
+                    "text": "Medium",
+                    "title": "Medium"
+                },
+                "id": 158,
+                "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
+                "name": "Pivoting, Tunneling, and Port Forwarding",
+                "tier": {
+                    "color": "info",
+                    "id": 3,
+                    "name": "Tier II",
+                    "number": 2
+                },
+                "url": "https://academy.hackthebox.com/module/details/158"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 88,
+                "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
+                "name": "Introduction to Python 3",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/88"
+            },
+            {
+                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+                "difficulty": {
+                    "color": "success",
+                    "id": 3,
+                    "level": 3,
+                    "text": "Easy",
+                    "title": "Easy"
+                },
+                "id": 19,
+                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+                "name": "Network Enumeration with Nmap",
+                "tier": {
+                    "color": "success",
+                    "id": 2,
+                    "name": "Tier I",
+                    "number": 1
+                },
+                "url": "https://academy.hackthebox.com/module/details/19"
+            }
+        ],
+        "active": false,
+        "authUserFirstRootTime": "6D 20H 43M",
+        "authUserFirstUserTime": "6D 19H 59M",
+        "authUserHasReviewed": false,
+        "authUserHasSubmittedMatrix": false,
+        "authUserInRootOwns": true,
+        "authUserInUserOwns": true,
+        "avatar": "/avatars/6d08e5f1919c77c0497213377f635e08.png",
+        "botHasBlood": false,
+        "can_access_walkthrough": false,
+        "difficultyText": "Easy",
+        "feedbackForChart": {
+            "counterBitHard": 752,
+            "counterBrainFuck": 129,
+            "counterCake": 722,
+            "counterEasy": 3311,
+            "counterExHard": 40,
+            "counterHard": 441,
+            "counterMedium": 1898,
+            "counterTooEasy": 3456,
+            "counterTooHard": 124,
+            "counterVeryEasy": 1002
+        },
+        "free": false,
+        "has_changelog": false,
+        "id": 543,
+        "info_status": null,
+        "ip": null,
+        "isGuidedEnabled": false,
+        "isSingleFlag": false,
+        "isTodo": false,
+        "machinePwnedDate": "2023-05-27 15:43:55",
+        "machine_mode": null,
+        "maker": {
+            "avatar": "https://account.hackthebox.com/storage/users/dc3f3ae7-52e4-4f3f-8cb4-bfc6c0f21378-avatar.png",
+            "id": 201596,
+            "isRespected": false,
+            "name": "sau123",
+            "profile_url": "https://app.hackthebox.com/profile/201596"
+        },
+        "maker2": null,
+        "name": "PC",
+        "os": "Linux",
+        "ownRank": 1807,
+        "playInfo": {
+            "active_player_count": 0,
+            "expires_at": null,
+            "isActive": false,
+            "isSpawned": null,
+            "isSpawning": false,
+            "life_remaining": null
+        },
+        "points": 0,
+        "priceTier": 1,
+        "recommended": false,
+        "release": "2023-05-20T19:00:00.000Z",
+        "requiredSubscription": "VIP",
+        "retired": true,
+        "reviews_count": 348,
+        "rootBlood": {
+            "blood_difference": "0H 26M 40S",
+            "created_at": "2023-05-20T19:26:40.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/a972ef11-f62a-4e2e-8b27-30c35caf248f-avatar.png",
+                "id": 388108,
+                "name": "htbas9du"
+            }
+        },
+        "root_owns_count": 10119,
+        "season_id": 1,
+        "show_go_vip": true,
+        "show_go_vip_server": false,
+        "sp_flag": 0,
+        "stars": 4.4,
+        "start_mode": "spawn",
+        "static_points": 20,
+        "switchServerWarning": null,
+        "synopsis": "PC is an Easy Difficulty Linux machine that features a `gRPC` endpoint that is vulnerable to SQL Injection. After enumerating and dumping the database&amp;amp;#039;s contents, plaintext credentials lead to `SSH` access to the machine. Listing locally running ports reveals an outdated version of the `pyLoad` service, which is susceptible to pre-authentication Remote Code Execution (RCE) via `CVE-2023-0297`. As the service is run by `root`, exploiting this vulnerability leads to fully elevated privileges.",
+        "userBlood": {
+            "blood_difference": "0H 16M 51S",
+            "created_at": "2023-05-20T19:16:51.000Z",
+            "user": {
+                "avatar": "https://account.hackthebox.com/storage/users/a972ef11-f62a-4e2e-8b27-30c35caf248f-avatar.png",
+                "id": 388108,
+                "name": "htbas9du"
+            }
+        },
+        "user_can_review": true,
+        "user_owns_count": 11062
+    }
+}
