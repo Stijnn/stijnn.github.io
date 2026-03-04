@@ -1,14 +1,14 @@
 import { Badge } from "./ui/badge"
 import { SiLinux } from 'react-icons/si'
 import { FaWindows } from 'react-icons/fa'
-import { Signal, SignalHigh, SignalLow, SignalMedium, SignalZeroIcon } from "lucide-react"
+import { Signal } from "lucide-react"
 import { cn } from "@/lib/utils";
 
 const OverlaidSignal = ({ level }: { level: number }) => {
   const percentage = (level / 5) * 100;
 
   return (
-    <div className="relative mr-2 h-3 w-3 flex-shrink-0">
+    <div className="relative mr-2 h-3 w-3 shrink-0">
       <Signal className="absolute inset-0 h-3 w-3 opacity-20" />
       <div 
         className="absolute inset-0 overflow-hidden" 

@@ -34,6 +34,16 @@ export const HomePage = () => {
                         </div>
                     </div>
                 </div>
+                <Card className="hover:not-active:scale-[99%] active:scale-[97%]" onClick={() => navigate("/cyber/profile")}>
+                    <CardHeader>
+                        <CardTitle>
+                            Cyber Profiles
+                        </CardTitle>
+                        <CardDescription>
+                            My profiles related to cyber activity
+                        </CardDescription>
+                    </CardHeader>
+                </Card>
                 <Card className="hover:not-active:scale-[99%] active:scale-[97%]" onClick={() => navigate("/cyber/writeups")}>
                     <CardHeader>
                         <CardTitle>
@@ -41,6 +51,16 @@ export const HomePage = () => {
                         </CardTitle>
                         <CardDescription>
                             List of writeups
+                        </CardDescription>
+                    </CardHeader>
+                </Card>
+                <Card className="hover:not-active:scale-[99%] active:scale-[97%]" onClick={() => navigate("/cyber/challenges")}>
+                    <CardHeader>
+                        <CardTitle>
+                            Challenges
+                        </CardTitle>
+                        <CardDescription>
+                            List of challenges
                         </CardDescription>
                     </CardHeader>
                 </Card>
