@@ -1,0 +1,108 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "1Y 10M 14D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/e4da3b7fbbce2345d7772b0674a318d5.svg",
+    "can_access_walkthough": false,
+    "category_name": "Web",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/e7c1bc86-e344-4120-83ba-a220a679452a-avatar.png",
+    "creator_id": 83743,
+    "creator_name": "clubby789",
+    "description": "Can you exploit this simple mistake?",
+    "difficulty": "Easy",
+    "difficulty_chart": {
+        "counterBitHard": 1315,
+        "counterBrainFuck": 421,
+        "counterCake": 5877,
+        "counterEasy": 10768,
+        "counterExHard": 103,
+        "counterHard": 896,
+        "counterMedium": 3445,
+        "counterTooEasy": 5639,
+        "counterTooHard": 287,
+        "counterVeryEasy": 5967
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": true,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": false,
+    "file_name": null,
+    "file_size": null,
+    "first_blood_time": "1H 4M 0S",
+    "first_blood_user": "r4j",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/a9a1db4f-9314-436c-98c7-49bcbd340741-avatar.png",
+    "first_blood_user_id": 13243,
+    "has_changelog": false,
+    "id": 152,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Templated",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "container"
+    ],
+    "points": 0,
+    "recommended": 0,
+    "release_date": "2020-10-23T19:00:00.000000Z",
+    "released": 1,
+    "retired": true,
+    "reviews_count": 3746,
+    "sha256": null,
+    "show_go_vip": true,
+    "solves": 34779,
+    "stars": 4.9,
+    "state": "retired",
+    "tags": [
+        {
+            "id": 3628,
+            "name": "Web Application",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3645,
+            "name": "Remote Code Execution",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3665,
+            "name": "Server Side Template Injection (SSTI)",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3801,
+            "name": "Flask",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4104,
+            "name": "Jinja",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4550,
+            "name": "Custom Applications",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4551,
+            "name": "Injections",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": true,
+    "user_submitted_difficulty": 1
+}

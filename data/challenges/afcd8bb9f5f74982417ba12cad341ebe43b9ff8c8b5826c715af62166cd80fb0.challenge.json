@@ -1,0 +1,128 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "5Y 8M 22D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/8f14e45fceea167a5a36dedd4bea2543.svg",
+    "can_access_walkthough": false,
+    "category_name": "Forensics",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/12857235-7882-4c2d-b7eb-c14946149ed3-avatar.png",
+    "creator_id": 3067,
+    "creator_name": "rotarydrone",
+    "description": "Suspicious traffic was detected from a recruiter&amp;#039;s virtual PC. A memory dump of the offending VM was captured before it was removed from the network for imaging and analysis. Our recruiter mentioned he received an email from someone regarding their resume. A copy of the email was recovered and is provided for reference. Find and decode the source of the malware to find the flag.",
+    "difficulty": "Easy",
+    "difficulty_chart": {
+        "counterBitHard": 1022,
+        "counterBrainFuck": 139,
+        "counterCake": 1198,
+        "counterEasy": 3329,
+        "counterExHard": 67,
+        "counterHard": 521,
+        "counterMedium": 2610,
+        "counterTooEasy": 2876,
+        "counterTooHard": 150,
+        "counterVeryEasy": 1379
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": null,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "reminiscent.zip",
+    "file_size": "145 MB",
+    "first_blood_time": "8H 4M 57S",
+    "first_blood_user": "alamot",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/6e5a2ae1-d1b7-4263-8f2a-7e7e3a380893-avatar.png",
+    "first_blood_user_id": 179,
+    "has_changelog": false,
+    "id": 39,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Reminiscent",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download"
+    ],
+    "points": "30",
+    "recommended": 0,
+    "release_date": "2017-10-26T19:00:00.000000Z",
+    "released": 1,
+    "retired": false,
+    "reviews_count": 1915,
+    "sha256": "a7e127f6b15671060219088672bced8d475d094b9df62726a0a09ab79e3e6641",
+    "show_go_vip": false,
+    "solves": 13410,
+    "stars": 4.9,
+    "state": "active",
+    "tags": [
+        {
+            "id": 3631,
+            "name": "Forensics",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3636,
+            "name": "Incident Response",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3736,
+            "name": "Powershell",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3903,
+            "name": "Thunderbird",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4180,
+            "name": "Phishing",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4193,
+            "name": "Shortcuts Abuse",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4407,
+            "name": "volatility",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4561,
+            "name": "Malware Analysis",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4564,
+            "name": "Memory",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4590,
+            "name": "Analysis and Triage",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4620,
+            "name": "memory dump",
+            "tag_category_id": 68
+        }
+    ],
+    "user_can_review": false,
+    "user_submitted_difficulty": 3
+}

@@ -1,0 +1,113 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "3Y 10M 18D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/8f14e45fceea167a5a36dedd4bea2543.svg",
+    "can_access_walkthough": false,
+    "category_name": "Forensics",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/9354806a-6326-4528-b0b0-7dad86d4943e-avatar.png",
+    "creator_id": 41600,
+    "creator_name": "artikrh",
+    "description": "An attacker has found a vulnerability in our web server that allows arbitrary PHP file upload in our Apache server. Suchlike, the hacker has uploaded a what seems to be like an obfuscated shell (support.php). We monitor our network 24/7 and generate logs from tcpdump (we provided the log file for the period of two minutes before we terminated the HTTP service for investigation), however, we need your help in analyzing and identifying commands the attacker wrote to understand what was compromised.",
+    "difficulty": "Easy",
+    "difficulty_chart": {
+        "counterBitHard": 635,
+        "counterBrainFuck": 111,
+        "counterCake": 359,
+        "counterEasy": 1324,
+        "counterExHard": 64,
+        "counterHard": 451,
+        "counterMedium": 1480,
+        "counterTooEasy": 1672,
+        "counterTooHard": 154,
+        "counterVeryEasy": 489
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": null,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "Obscure.zip",
+    "file_size": "215 KB",
+    "first_blood_time": "0H 21M 27S",
+    "first_blood_user": "jkr",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+    "first_blood_user_id": 77141,
+    "has_changelog": false,
+    "id": 84,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Obscure",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download"
+    ],
+    "points": "30",
+    "recommended": 0,
+    "release_date": "2019-08-30T19:00:00.000000Z",
+    "released": 1,
+    "retired": false,
+    "reviews_count": 1054,
+    "sha256": "628ee39b358de7d8bf8779c82c301a9082f6b4ccd825143f15f0e008edcdda4b",
+    "show_go_vip": false,
+    "solves": 6778,
+    "stars": 4.9,
+    "state": "active",
+    "tags": [
+        {
+            "id": 3631,
+            "name": "Forensics",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3722,
+            "name": "PHP",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3879,
+            "name": "KeePass",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4138,
+            "name": "Packet Capture Analysis",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4150,
+            "name": "Password Cracking",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4223,
+            "name": "Deobfuscation",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4383,
+            "name": "Wireshark",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4560,
+            "name": "Network",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": false,
+    "user_submitted_difficulty": 2
+}

@@ -1,0 +1,154 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "15D 1H 44M",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/a87ff679a2f3e71d9181a67b7542122c.svg",
+    "can_access_walkthough": false,
+    "category_name": "Pwn",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/97c84499-93e1-4bb8-bbc5-679f5cec51ff-avatar.png",
+    "creator_id": 70668,
+    "creator_name": "w3th4nds",
+    "description": "We got access to the Admin Panel! The last part of the mission is to change the target location of the missiles. We can probably target Draeger&#039;s HQ or some other Golden Fang&#039;s spaceships. Draeger&#039;s HQ might be out of the scope for now, but we can certainly cause significant damage to his army.",
+    "difficulty": "Very Easy",
+    "difficulty_chart": {
+        "counterBitHard": 21,
+        "counterBrainFuck": 4,
+        "counterCake": 68,
+        "counterEasy": 100,
+        "counterExHard": 1,
+        "counterHard": 14,
+        "counterMedium": 51,
+        "counterTooEasy": 108,
+        "counterTooHard": 4,
+        "counterVeryEasy": 57
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": true,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "Space_pirate:_Retribution.zip",
+    "file_size": "2 MB",
+    "first_blood_time": "0H 0M 0S",
+    "first_blood_user": "HTB-Bot",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/591b364c-8506-4b1b-9421-5855a4a117cc-avatar.png",
+    "first_blood_user_id": 16,
+    "has_changelog": false,
+    "id": 332,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Space pirate: Retribution",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download",
+        "container"
+    ],
+    "points": 0,
+    "recommended": 0,
+    "release_date": "2022-05-27T20:00:00.000000Z",
+    "released": 1,
+    "retired": true,
+    "reviews_count": 65,
+    "sha256": "db822ad1b5353b3af36299d4f2c1b43fe7961c8180bfd48369943d639bbf232f",
+    "show_go_vip": true,
+    "solves": 449,
+    "stars": 4.7,
+    "state": "retired",
+    "tags": [
+        {
+            "id": 3632,
+            "name": "Vulnerability Assessment",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3640,
+            "name": "Buffer Overflow",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3739,
+            "name": "C",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3752,
+            "name": "Assembly",
+            "tag_category_id": 66
+        },
+        {
+            "id": 4005,
+            "name": "Linux",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4063,
+            "name": "x64",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4136,
+            "name": "Binary Exploitation",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4145,
+            "name": "Exploit Development",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4170,
+            "name": "ROP Chains",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4203,
+            "name": "Decompilation",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4274,
+            "name": "Disassembly",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4336,
+            "name": "Ghidra",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4398,
+            "name": "GDB",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4438,
+            "name": "pwntools",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4568,
+            "name": "Reverse Engineering",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4570,
+            "name": "Software & OS exploitation",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": true,
+    "user_submitted_difficulty": 4
+}

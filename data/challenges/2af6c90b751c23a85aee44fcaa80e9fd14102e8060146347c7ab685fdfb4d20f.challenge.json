@@ -1,0 +1,108 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "1Y 3M 1D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/c81e728d9d4c2f636f067f89cc14862c.svg",
+    "can_access_walkthough": false,
+    "category_name": "Crypto",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/2f2797ca-31b4-445c-8106-da2d70cb5a1a-avatar.png",
+    "creator_id": 23,
+    "creator_name": "P3t4",
+    "description": "You are after an organised crime group which is responsible for the illegal weapon market in your country. As a secret agent, you have infiltrated the group enough to be included in meetings with clients. During the last negotiation, you found one of the confidential messages for the customer. It contains crucial information about the delivery. Do you think you can decrypt it?",
+    "difficulty": "Very Easy",
+    "difficulty_chart": {
+        "counterBitHard": 528,
+        "counterBrainFuck": 258,
+        "counterCake": 6173,
+        "counterEasy": 5166,
+        "counterExHard": 57,
+        "counterHard": 381,
+        "counterMedium": 1417,
+        "counterTooEasy": 2514,
+        "counterTooHard": 136,
+        "counterVeryEasy": 4907
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": null,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "BabyEncryption.zip",
+    "file_size": "631 bytes",
+    "first_blood_time": "0H 1M 39S",
+    "first_blood_user": "willwam845",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/f46344f0-4fc7-4840-99a3-beafd6bb7f7f-avatar.png",
+    "first_blood_user_id": 219091,
+    "has_changelog": false,
+    "id": 228,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "BabyEncryption",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download"
+    ],
+    "points": "10",
+    "recommended": 0,
+    "release_date": "2021-05-28T20:00:00.000000Z",
+    "released": 1,
+    "retired": false,
+    "reviews_count": 1140,
+    "sha256": "19e74df58d39a87c64973661adf8134814d733feb4e041c8ffb3c06319f85320",
+    "show_go_vip": false,
+    "solves": 21868,
+    "stars": 4.9,
+    "state": "active",
+    "tags": [
+        {
+            "id": 3632,
+            "name": "Vulnerability Assessment",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3677,
+            "name": "Weak Cryptography",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3723,
+            "name": "Python",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3762,
+            "name": "Custom",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4227,
+            "name": "Decrypt",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4567,
+            "name": "Source Code Analysis",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4571,
+            "name": "Cryptography",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": false,
+    "user_submitted_difficulty": 1
+}

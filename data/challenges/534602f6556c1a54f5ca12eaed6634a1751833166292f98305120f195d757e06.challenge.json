@@ -1,0 +1,114 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "3Y 3M 19D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/e4da3b7fbbce2345d7772b0674a318d5.svg",
+    "can_access_walkthough": true,
+    "category_name": "Web",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/be84f652-4afe-49af-a757-9a5a20fffebb-avatar.png",
+    "creator_id": 172213,
+    "creator_name": "Xclow3n",
+    "description": "There&#039;s a new trend of an application that generates a spooky name for you. Users of that application later discovered that their real names were also magically changed, causing havoc in their life. Could you help bring down this application?",
+    "difficulty": "Very Easy",
+    "difficulty_chart": {
+        "counterBitHard": 344,
+        "counterBrainFuck": 198,
+        "counterCake": 3031,
+        "counterEasy": 3269,
+        "counterExHard": 31,
+        "counterHard": 248,
+        "counterMedium": 863,
+        "counterTooEasy": 1821,
+        "counterTooHard": 102,
+        "counterVeryEasy": 2831
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": true,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "Spookifier.zip",
+    "file_size": "30 KB",
+    "first_blood_time": "3H 45M 31S",
+    "first_blood_user": "HTB-Bot",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/591b364c-8506-4b1b-9421-5855a4a117cc-avatar.png",
+    "first_blood_user_id": 16,
+    "has_changelog": false,
+    "id": 413,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Spookifier",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download",
+        "container"
+    ],
+    "points": 0,
+    "recommended": 1,
+    "release_date": "2022-11-04T16:14:29.000000Z",
+    "released": 1,
+    "retired": true,
+    "reviews_count": 190,
+    "sha256": "614169fd8610c21b88f7cddc62cf595450e6b1ec0666e812ba14bd4f33b789de",
+    "show_go_vip": false,
+    "solves": 14477,
+    "stars": 4.6,
+    "state": "retired_free",
+    "tags": [
+        {
+            "id": 3628,
+            "name": "Web Application",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3632,
+            "name": "Vulnerability Assessment",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3665,
+            "name": "Server Side Template Injection (SSTI)",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3723,
+            "name": "Python",
+            "tag_category_id": 66
+        },
+        {
+            "id": 4105,
+            "name": "Mako",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4550,
+            "name": "Custom Applications",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4551,
+            "name": "Injections",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4567,
+            "name": "Source Code Analysis",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": true,
+    "user_submitted_difficulty": 1
+}

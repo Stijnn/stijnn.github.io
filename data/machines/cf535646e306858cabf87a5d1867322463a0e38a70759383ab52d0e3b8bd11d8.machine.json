@@ -1,175 +1,173 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 77,
-                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
-                "name": "Getting Started",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/77"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 109,
-                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
-                "name": "Command Injections",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/109"
+            "url": "https://academy.hackthebox.com/module/details/19"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "8D 4H 2M",
-        "authUserFirstUserTime": "8D 3H 53M",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": true,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/3adcfd6093f8ddb4dffe8422da6377c8.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 929,
-            "counterBrainFuck": 180,
-            "counterCake": 1729,
-            "counterEasy": 9018,
-            "counterExHard": 66,
-            "counterHard": 519,
-            "counterMedium": 3037,
-            "counterTooEasy": 5375,
-            "counterTooHard": 161,
-            "counterVeryEasy": 3223
+            "id": 77,
+            "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+            "name": "Getting Started",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/77"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 513,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2022-12-04 23:02:15",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/02938ce4-a2c2-4bd0-ad33-80a2b5ebe30a-avatar.png",
-            "id": 27582,
-            "isRespected": false,
-            "name": "Nauten",
-            "profile_url": "https://app.hackthebox.com/profile/27582"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 109,
+            "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+            "name": "Command Injections",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/109"
         },
-        "maker2": null,
-        "name": "Precious",
-        "os": "Linux",
-        "ownRank": 1982,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
-        },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2022-11-26T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 645,
-        "rootBlood": {
-            "blood_difference": "0H 12M 56S",
-            "created_at": "2022-11-26T19:12:56.000Z",
-            "user": {
-                "avatar": null,
-                "id": 476556,
-                "name": "irogir"
-            }
-        },
-        "root_owns_count": 22528,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.6,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "Precious is an Easy Difficulty Linux machine, that focuses on the `Ruby` language. It hosts a custom `Ruby` web application, using an outdated library, namely pdfkit, which is vulnerable to `CVE-2022-25765`, leading to an initial shell on the target machine. After a pivot using plaintext credentials that are found in a Gem repository `config` file, the box concludes with an insecure deserialization attack on a  custom, outdated,  `Ruby`  script.",
-        "userBlood": {
-            "blood_difference": "0H 6M 59S",
-            "created_at": "2022-11-26T19:06:59.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
-                "id": 77141,
-                "name": "jkr"
-            }
-        },
-        "user_can_review": true,
-        "user_owns_count": 24473
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "8D 4H 2M",
+    "authUserFirstUserTime": "8D 3H 53M",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": true,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/3adcfd6093f8ddb4dffe8422da6377c8.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 929,
+        "counterBrainFuck": 180,
+        "counterCake": 1729,
+        "counterEasy": 9021,
+        "counterExHard": 66,
+        "counterHard": 519,
+        "counterMedium": 3037,
+        "counterTooEasy": 5376,
+        "counterTooHard": 161,
+        "counterVeryEasy": 3223
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 513,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2022-12-04 23:02:15",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/02938ce4-a2c2-4bd0-ad33-80a2b5ebe30a-avatar.png",
+        "id": 27582,
+        "isRespected": false,
+        "name": "Nauten",
+        "profile_url": "https://app.hackthebox.com/profile/27582"
+    },
+    "maker2": null,
+    "name": "Precious",
+    "os": "Linux",
+    "ownRank": 1982,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2022-11-26T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 645,
+    "rootBlood": {
+        "blood_difference": "0H 12M 56S",
+        "created_at": "2022-11-26T19:12:56.000Z",
+        "user": {
+            "avatar": null,
+            "id": 476556,
+            "name": "irogir"
+        }
+    },
+    "root_owns_count": 22531,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.6,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "Precious is an Easy Difficulty Linux machine, that focuses on the `Ruby` language. It hosts a custom `Ruby` web application, using an outdated library, namely pdfkit, which is vulnerable to `CVE-2022-25765`, leading to an initial shell on the target machine. After a pivot using plaintext credentials that are found in a Gem repository `config` file, the box concludes with an insecure deserialization attack on a  custom, outdated,  `Ruby`  script.",
+    "userBlood": {
+        "blood_difference": "0H 6M 59S",
+        "created_at": "2022-11-26T19:06:59.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+            "id": 77141,
+            "name": "jkr"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 24476
 }

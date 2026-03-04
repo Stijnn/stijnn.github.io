@@ -1,315 +1,313 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 20,
-                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
-                "name": "Cracking Passwords with Hashcat",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/20"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 23,
-                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
-                "name": "File Inclusion",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/23"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 33,
-                "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
-                "name": "SQL Injection Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/33"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/58/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 58,
-                "logo": "https://academy.hackthebox.com/storage/modules/58/logo.png",
-                "name": "SQLMap Essentials",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/58"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/57/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 57,
-                "logo": "https://academy.hackthebox.com/storage/modules/57/logo.png",
-                "name": "Login Brute Forcing",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/57"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 147,
-                "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
-                "name": "Password Attacks",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/147"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/27/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 27,
-                "logo": "https://academy.hackthebox.com/storage/modules/27/logo.png",
-                "name": "DNS Enumeration Using Python",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/27"
-            },
-            {
-                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 112,
-                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
-                "name": "Footprinting",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/112"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "2M 22D 22H",
-        "authUserFirstUserTime": "2M 22D 22H",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/ca56ef43d636aff7da48a8b484756cfe.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 1020,
-            "counterBrainFuck": 106,
-            "counterCake": 308,
-            "counterEasy": 1804,
-            "counterExHard": 59,
-            "counterHard": 605,
-            "counterMedium": 2543,
-            "counterTooEasy": 2730,
-            "counterTooHard": 173,
-            "counterVeryEasy": 484
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 477,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2022-09-11 17:55:11",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/07180c49-8788-4196-b6bf-6f4fbee77243-avatar.png",
-            "id": 184611,
-            "isRespected": false,
-            "name": "Geiseric",
-            "profile_url": "https://app.hackthebox.com/profile/184611"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 20,
+            "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+            "name": "Cracking Passwords with Hashcat",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/20"
         },
-        "maker2": null,
-        "name": "Trick",
-        "os": "Linux",
-        "ownRank": 4356,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 23,
+            "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+            "name": "File Inclusion",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/23"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2022-06-18T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 219,
-        "rootBlood": {
-            "blood_difference": "0H 56M 24S",
-            "created_at": "2022-06-18T19:56:24.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/405b7f6c-c5fc-4533-ac3f-53508ff9b429-avatar.png",
-                "id": 87804,
-                "name": "jazzpizazz"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/33/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 33,
+            "logo": "https://academy.hackthebox.com/storage/modules/33/logo.png",
+            "name": "SQL Injection Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/33"
         },
-        "root_owns_count": 8520,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.1,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "Trick is an Easy Linux machine that features a DNS server and multiple vHost&amp;amp;amp;amp;amp;#039;s that all require various steps to gain a foothold. It requires basic knowledge of DNS in order to get a domain name and then subdomain that can be used to access the first vHost. On the first vHost we are greeted with a Payroll Management System that is vulnerable to SQL Injection. Using `sqlmap` we find we have file privileges and can read system files. Reading an Nginx configuration file reveals another vHost. This vHost contains a Local File Inclusion (LFI) vulnerability that can be exploited. Sending a mail to one of the users with PHP code embedded and then including that mail with the LFI allows for Remote Code Execution (RCE). After the initial foothold we find a Sudo command that can be executed without a password. The command restarts the `fail2ban` service. The configuration directory of fail2ban contains a directory that is owned by a group that the current user is part of. The user has write access to the directory and can rename a configuration file and replace it with their own, which leads to Remote Code Execution  as root once a ban is triggered.",
-        "userBlood": {
-            "blood_difference": "0H 31M 8S",
-            "created_at": "2022-06-18T19:31:08.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/b6df39a8-026f-45e9-b6bd-008a6fb36acb-avatar.png",
-                "id": 270601,
-                "name": "0xCaue"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/58/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 58,
+            "logo": "https://academy.hackthebox.com/storage/modules/58/logo.png",
+            "name": "SQLMap Essentials",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/58"
         },
-        "user_can_review": true,
-        "user_owns_count": 10020
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/57/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 57,
+            "logo": "https://academy.hackthebox.com/storage/modules/57/logo.png",
+            "name": "Login Brute Forcing",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/57"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/147/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 147,
+            "logo": "https://academy.hackthebox.com/storage/modules/147/logo.png",
+            "name": "Password Attacks",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/147"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/27/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 27,
+            "logo": "https://academy.hackthebox.com/storage/modules/27/logo.png",
+            "name": "DNS Enumeration Using Python",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/27"
+        },
+        {
+            "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 112,
+            "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+            "name": "Footprinting",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/112"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "2M 22D 22H",
+    "authUserFirstUserTime": "2M 22D 22H",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/ca56ef43d636aff7da48a8b484756cfe.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 1020,
+        "counterBrainFuck": 107,
+        "counterCake": 308,
+        "counterEasy": 1805,
+        "counterExHard": 59,
+        "counterHard": 606,
+        "counterMedium": 2544,
+        "counterTooEasy": 2731,
+        "counterTooHard": 173,
+        "counterVeryEasy": 484
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 477,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2022-09-11 17:55:11",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/07180c49-8788-4196-b6bf-6f4fbee77243-avatar.png",
+        "id": 184611,
+        "isRespected": false,
+        "name": "Geiseric",
+        "profile_url": "https://app.hackthebox.com/profile/184611"
+    },
+    "maker2": null,
+    "name": "Trick",
+    "os": "Linux",
+    "ownRank": 4356,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2022-06-18T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 219,
+    "rootBlood": {
+        "blood_difference": "0H 56M 24S",
+        "created_at": "2022-06-18T19:56:24.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/405b7f6c-c5fc-4533-ac3f-53508ff9b429-avatar.png",
+            "id": 87804,
+            "name": "jazzpizazz"
+        }
+    },
+    "root_owns_count": 8525,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.1,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "Trick is an Easy Linux machine that features a DNS server and multiple vHost&amp;amp;amp;amp;amp;#039;s that all require various steps to gain a foothold. It requires basic knowledge of DNS in order to get a domain name and then subdomain that can be used to access the first vHost. On the first vHost we are greeted with a Payroll Management System that is vulnerable to SQL Injection. Using `sqlmap` we find we have file privileges and can read system files. Reading an Nginx configuration file reveals another vHost. This vHost contains a Local File Inclusion (LFI) vulnerability that can be exploited. Sending a mail to one of the users with PHP code embedded and then including that mail with the LFI allows for Remote Code Execution (RCE). After the initial foothold we find a Sudo command that can be executed without a password. The command restarts the `fail2ban` service. The configuration directory of fail2ban contains a directory that is owned by a group that the current user is part of. The user has write access to the directory and can rename a configuration file and replace it with their own, which leads to Remote Code Execution  as root once a ban is triggered.",
+    "userBlood": {
+        "blood_difference": "0H 31M 8S",
+        "created_at": "2022-06-18T19:31:08.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/b6df39a8-026f-45e9-b6bd-008a6fb36acb-avatar.png",
+            "id": 270601,
+            "name": "0xCaue"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 10025
 }

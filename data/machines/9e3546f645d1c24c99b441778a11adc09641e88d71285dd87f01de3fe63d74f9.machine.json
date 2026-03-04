@@ -1,215 +1,213 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 23,
-                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
-                "name": "File Inclusion",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/23"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 54,
-                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
-                "name": "Attacking Web Applications with Ffuf",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/54"
+            "url": "https://academy.hackthebox.com/module/details/19"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
+            "id": 23,
+            "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+            "name": "File Inclusion",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 88,
-                "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
-                "name": "Introduction to Python 3",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/88"
+            "url": "https://academy.hackthebox.com/module/details/23"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "1D 22H 46M",
-        "authUserFirstUserTime": "1D 22H 46M",
-        "authUserHasReviewed": true,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/d7a56d5f25100d0a918b90de80122f82.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Medium",
-        "feedbackForChart": {
-            "counterBitHard": 968,
-            "counterBrainFuck": 65,
-            "counterCake": 390,
-            "counterEasy": 606,
-            "counterExHard": 34,
-            "counterHard": 574,
-            "counterMedium": 1543,
-            "counterTooEasy": 706,
-            "counterTooHard": 123,
-            "counterVeryEasy": 265
+            "id": 54,
+            "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+            "name": "Attacking Web Applications with Ffuf",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/54"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 493,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2022-09-05 17:46:37",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/883ff3fc-5a45-4723-bd8f-eedd3e818a2b-avatar.png",
-            "id": 1303,
-            "isRespected": true,
-            "name": "AB2",
-            "profile_url": "https://app.hackthebox.com/profile/1303"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
         },
-        "maker2": null,
-        "name": "UpDown",
-        "os": "Linux",
-        "ownRank": 209,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/88/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 88,
+            "logo": "https://academy.hackthebox.com/storage/modules/88/logo.png",
+            "name": "Introduction to Python 3",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/88"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2022-09-03T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 172,
-        "rootBlood": {
-            "blood_difference": "0H 53M 25S",
-            "created_at": "2022-09-03T19:53:25.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/b12d27de-77f4-493c-9f69-a7eb60247a0e-avatar.png",
-                "id": 114435,
-                "name": "celesian"
-            }
-        },
-        "root_owns_count": 5482,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.4,
-        "start_mode": "spawn",
-        "static_points": 30,
-        "switchServerWarning": null,
-        "synopsis": "UpDown is a medium difficulty Linux machine with SSH and Apache servers exposed. On the Apache server a web application is featured that allows users to check if a webpage is up. A directory named `.git` is identified on the server and can be downloaded to reveal the source code of the `dev` subdomain running on the target, which can only be accessed with a special `HTTP` header. Furthermore, the subdomain allows files to be uploaded, leading to remote code execution using the `phar://` PHP wrapper. The Pivot consists of injecting code into a `SUID` `Python` script and obtaining a shell as the `developer` user, who may run `easy_install` with `Sudo`, without a password. This can be leveraged by creating a malicious python script and running `easy_install` on it, as the elevated privileges are not dropped, allowing us to maintain access as `root`.",
-        "userBlood": {
-            "blood_difference": "0H 51M 34S",
-            "created_at": "2022-09-03T19:51:34.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/b12d27de-77f4-493c-9f69-a7eb60247a0e-avatar.png",
-                "id": 114435,
-                "name": "celesian"
-            }
-        },
-        "user_can_review": true,
-        "user_owns_count": 5488
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "1D 22H 46M",
+    "authUserFirstUserTime": "1D 22H 46M",
+    "authUserHasReviewed": true,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/d7a56d5f25100d0a918b90de80122f82.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Medium",
+    "feedbackForChart": {
+        "counterBitHard": 968,
+        "counterBrainFuck": 65,
+        "counterCake": 390,
+        "counterEasy": 606,
+        "counterExHard": 34,
+        "counterHard": 574,
+        "counterMedium": 1543,
+        "counterTooEasy": 706,
+        "counterTooHard": 123,
+        "counterVeryEasy": 265
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 493,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2022-09-05 17:46:37",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/883ff3fc-5a45-4723-bd8f-eedd3e818a2b-avatar.png",
+        "id": 1303,
+        "isRespected": true,
+        "name": "AB2",
+        "profile_url": "https://app.hackthebox.com/profile/1303"
+    },
+    "maker2": null,
+    "name": "UpDown",
+    "os": "Linux",
+    "ownRank": 209,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2022-09-03T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 172,
+    "rootBlood": {
+        "blood_difference": "0H 53M 25S",
+        "created_at": "2022-09-03T19:53:25.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/b12d27de-77f4-493c-9f69-a7eb60247a0e-avatar.png",
+            "id": 114435,
+            "name": "celesian"
+        }
+    },
+    "root_owns_count": 5483,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.4,
+    "start_mode": "spawn",
+    "static_points": 30,
+    "switchServerWarning": null,
+    "synopsis": "UpDown is a medium difficulty Linux machine with SSH and Apache servers exposed. On the Apache server a web application is featured that allows users to check if a webpage is up. A directory named `.git` is identified on the server and can be downloaded to reveal the source code of the `dev` subdomain running on the target, which can only be accessed with a special `HTTP` header. Furthermore, the subdomain allows files to be uploaded, leading to remote code execution using the `phar://` PHP wrapper. The Pivot consists of injecting code into a `SUID` `Python` script and obtaining a shell as the `developer` user, who may run `easy_install` with `Sudo`, without a password. This can be leveraged by creating a malicious python script and running `easy_install` on it, as the elevated privileges are not dropped, allowing us to maintain access as `root`.",
+    "userBlood": {
+        "blood_difference": "0H 51M 34S",
+        "created_at": "2022-09-03T19:51:34.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/b12d27de-77f4-493c-9f69-a7eb60247a0e-avatar.png",
+            "id": 114435,
+            "name": "celesian"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 5488
 }
