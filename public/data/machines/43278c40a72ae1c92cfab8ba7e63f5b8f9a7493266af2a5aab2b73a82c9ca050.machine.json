@@ -1,261 +1,259 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 280,
-                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
-                "name": "Web Fuzzing",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/280"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 54,
-                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
-                "name": "Attacking Web Applications with Ffuf",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/54"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 77,
-                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
-                "name": "Getting Started",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/77"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 115,
-                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
-                "name": "Shells & Payloads",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/115"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 158,
-                "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
-                "name": "Pivoting, Tunneling, and Port Forwarding",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/158"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "1M 2D 20H",
-        "authUserFirstUserTime": "1M 2D 20H",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": true,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/c9efb253e7d1d9b407113e11afdaa905.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 406,
-            "counterBrainFuck": 101,
-            "counterCake": 967,
-            "counterEasy": 5309,
-            "counterExHard": 19,
-            "counterHard": 261,
-            "counterMedium": 1018,
-            "counterTooEasy": 3218,
-            "counterTooHard": 55,
-            "counterVeryEasy": 1294
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": true,
-        "id": 660,
-        "info_status": "As is common in real life pentests, you will start the Planning box with credentials for the following account: admin / 0D5oT70Fq13EvB5r",
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2025-06-13 15:37:36",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/0fe6b000-6762-43d4-be18-fd5e6fe39e3f-avatar.png",
-            "id": 128944,
-            "isRespected": false,
-            "name": "d00msl4y3r",
-            "profile_url": "https://app.hackthebox.com/profile/128944"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
         },
-        "maker2": {
-            "avatar": null,
-            "id": 1076236,
-            "isRespected": false,
-            "name": "FisMatHack",
-            "profile_url": "https://app.hackthebox.com/profile/1076236"
+        {
+            "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 280,
+            "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+            "name": "Web Fuzzing",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/280"
         },
-        "name": "Planning",
-        "os": "Linux",
-        "ownRank": 5158,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 54,
+            "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+            "name": "Attacking Web Applications with Ffuf",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/54"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2025-05-10T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 486,
-        "rootBlood": {
-            "blood_difference": "1H 9M 6S",
-            "created_at": "2025-05-10T20:09:06.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/b97b26f7-09b5-46dd-a922-4b9fae4fbfb1-avatar.png",
-                "id": 1062321,
-                "name": "GUCHIHACKER"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 77,
+            "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+            "name": "Getting Started",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/77"
         },
-        "root_owns_count": 11087,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 3.9,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "`Planning` is an easy difficulty Linux machine that features web enumeration, subdomain fuzzing, and exploitation of a vulnerable `Grafana` instance to [CVE-2024-9264](https://nvd.nist.gov/vuln/detail/CVE-2024-9264). After gaining initial access to a Docker container, an exposed password enables lateral movement to the host system due to password reuse. Finally, a custom cron management application with `root` privileges can be leveraged to achieve full system compromise.",
-        "userBlood": {
-            "blood_difference": "1H 1M 47S",
-            "created_at": "2025-05-10T20:01:47.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/08d53aa3-8c55-4454-aca9-1fd3820f9e04-avatar.png",
-                "id": 189926,
-                "name": "shkz"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 115,
+            "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+            "name": "Shells & Payloads",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/115"
         },
-        "user_can_review": true,
-        "user_owns_count": 12196
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 158,
+            "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
+            "name": "Pivoting, Tunneling, and Port Forwarding",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/158"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "1M 2D 20H",
+    "authUserFirstUserTime": "1M 2D 20H",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": true,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/c9efb253e7d1d9b407113e11afdaa905.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 406,
+        "counterBrainFuck": 101,
+        "counterCake": 967,
+        "counterEasy": 5310,
+        "counterExHard": 19,
+        "counterHard": 261,
+        "counterMedium": 1018,
+        "counterTooEasy": 3218,
+        "counterTooHard": 55,
+        "counterVeryEasy": 1294
+    },
+    "free": false,
+    "has_changelog": true,
+    "id": 660,
+    "info_status": "As is common in real life pentests, you will start the Planning box with credentials for the following account: admin / 0D5oT70Fq13EvB5r",
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2025-06-13 15:37:36",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/0fe6b000-6762-43d4-be18-fd5e6fe39e3f-avatar.png",
+        "id": 128944,
+        "isRespected": false,
+        "name": "d00msl4y3r",
+        "profile_url": "https://app.hackthebox.com/profile/128944"
+    },
+    "maker2": {
+        "avatar": null,
+        "id": 1076236,
+        "isRespected": false,
+        "name": "FisMatHack",
+        "profile_url": "https://app.hackthebox.com/profile/1076236"
+    },
+    "name": "Planning",
+    "os": "Linux",
+    "ownRank": 5158,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2025-05-10T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 486,
+    "rootBlood": {
+        "blood_difference": "1H 9M 6S",
+        "created_at": "2025-05-10T20:09:06.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/b97b26f7-09b5-46dd-a922-4b9fae4fbfb1-avatar.png",
+            "id": 1062321,
+            "name": "GUCHIHACKER"
+        }
+    },
+    "root_owns_count": 11088,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 3.9,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "`Planning` is an easy difficulty Linux machine that features web enumeration, subdomain fuzzing, and exploitation of a vulnerable `Grafana` instance to [CVE-2024-9264](https://nvd.nist.gov/vuln/detail/CVE-2024-9264). After gaining initial access to a Docker container, an exposed password enables lateral movement to the host system due to password reuse. Finally, a custom cron management application with `root` privileges can be leveraged to achieve full system compromise.",
+    "userBlood": {
+        "blood_difference": "1H 1M 47S",
+        "created_at": "2025-05-10T20:01:47.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/08d53aa3-8c55-4454-aca9-1fd3820f9e04-avatar.png",
+            "id": 189926,
+            "name": "shkz"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 12197
 }

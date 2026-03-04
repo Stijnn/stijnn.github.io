@@ -1,181 +1,179 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/236/avatar.png",
-                "difficulty": {
-                    "color": "danger",
-                    "id": 9,
-                    "level": 9,
-                    "text": "Hard",
-                    "title": "Hard"
-                },
-                "id": 236,
-                "logo": "https://academy.hackthebox.com/storage/modules/236/logo.png",
-                "name": "ADCS Attacks",
-                "tier": {
-                    "color": "primary",
-                    "id": 4,
-                    "name": "Tier III",
-                    "number": 3
-                },
-                "url": "https://academy.hackthebox.com/module/details/236"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/236/avatar.png",
+            "difficulty": {
+                "color": "danger",
+                "id": 9,
+                "level": 9,
+                "text": "Hard",
+                "title": "Hard"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+            "id": 236,
+            "logo": "https://academy.hackthebox.com/storage/modules/236/logo.png",
+            "name": "ADCS Attacks",
+            "tier": {
+                "color": "primary",
+                "id": 4,
+                "name": "Tier III",
+                "number": 3
             },
-            {
-                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 112,
-                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
-                "name": "Footprinting",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/112"
+            "url": "https://academy.hackthebox.com/module/details/236"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 20,
-                "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
-                "name": "Cracking Passwords with Hashcat",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/20"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "1D 23H 9M",
-        "authUserFirstUserTime": "1D 21H 55M",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/e6257bbacb2ddd56f5703bb61eadd8cb.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Medium",
-        "feedbackForChart": {
-            "counterBitHard": 1296,
-            "counterBrainFuck": 122,
-            "counterCake": 107,
-            "counterEasy": 492,
-            "counterExHard": 79,
-            "counterHard": 818,
-            "counterMedium": 1946,
-            "counterTooEasy": 1231,
-            "counterTooHard": 260,
-            "counterVeryEasy": 104
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 553,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2023-07-17 18:09:17",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/a07ab1f7-c03c-4fc5-8381-68bfd3f453c2-avatar.png",
-            "id": 2984,
-            "isRespected": false,
-            "name": "mrb3n8132",
-            "profile_url": "https://app.hackthebox.com/profile/2984"
+        {
+            "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 112,
+            "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b3-94ef-464c-a139-d250c792f69d.png",
+            "name": "Footprinting",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/112"
         },
-        "maker2": {
-            "avatar": null,
-            "id": 206770,
-            "isRespected": false,
-            "name": "Sentinal",
-            "profile_url": "https://app.hackthebox.com/profile/206770"
-        },
-        "name": "Authority",
-        "os": "Windows",
-        "ownRank": 298,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
-        },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2023-07-15T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 244,
-        "rootBlood": {
-            "blood_difference": "0H 45M 56S",
-            "created_at": "2023-07-15T19:45:56.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
-                "id": 139466,
-                "name": "szymex73"
-            }
-        },
-        "root_owns_count": 5014,
-        "season_id": 2,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.7,
-        "start_mode": "spawn",
-        "static_points": 30,
-        "switchServerWarning": null,
-        "synopsis": "Authority is a medium-difficulty Windows machine that highlights the dangers of misconfigurations, password reuse, storing credentials on shares, and demonstrates how default settings in Active Directory (such as the ability for all domain users to add up to 10 computers to the domain)  can be combined with other issues (vulnerable AD CS certificate templates) to take over a domain.",
-        "userBlood": {
-            "blood_difference": "0H 34M 55S",
-            "created_at": "2023-07-15T19:34:55.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/c1564467-bbf4-424f-aaa0-3329274babd1-avatar.png",
-                "id": 637320,
-                "name": "kozmer"
-            }
-        },
-        "user_can_review": true,
-        "user_owns_count": 6043
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/20/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 20,
+            "logo": "https://academy.hackthebox.com/storage/modules/20/logo.png",
+            "name": "Cracking Passwords with Hashcat",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/20"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "1D 23H 9M",
+    "authUserFirstUserTime": "1D 21H 55M",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/e6257bbacb2ddd56f5703bb61eadd8cb.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Medium",
+    "feedbackForChart": {
+        "counterBitHard": 1296,
+        "counterBrainFuck": 122,
+        "counterCake": 107,
+        "counterEasy": 492,
+        "counterExHard": 79,
+        "counterHard": 818,
+        "counterMedium": 1948,
+        "counterTooEasy": 1233,
+        "counterTooHard": 260,
+        "counterVeryEasy": 104
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 553,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2023-07-17 18:09:17",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/a07ab1f7-c03c-4fc5-8381-68bfd3f453c2-avatar.png",
+        "id": 2984,
+        "isRespected": false,
+        "name": "mrb3n8132",
+        "profile_url": "https://app.hackthebox.com/profile/2984"
+    },
+    "maker2": {
+        "avatar": null,
+        "id": 206770,
+        "isRespected": false,
+        "name": "Sentinal",
+        "profile_url": "https://app.hackthebox.com/profile/206770"
+    },
+    "name": "Authority",
+    "os": "Windows",
+    "ownRank": 298,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2023-07-15T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 244,
+    "rootBlood": {
+        "blood_difference": "0H 45M 56S",
+        "created_at": "2023-07-15T19:45:56.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+            "id": 139466,
+            "name": "szymex73"
+        }
+    },
+    "root_owns_count": 5021,
+    "season_id": 2,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.7,
+    "start_mode": "spawn",
+    "static_points": 30,
+    "switchServerWarning": null,
+    "synopsis": "Authority is a medium-difficulty Windows machine that highlights the dangers of misconfigurations, password reuse, storing credentials on shares, and demonstrates how default settings in Active Directory (such as the ability for all domain users to add up to 10 computers to the domain)  can be combined with other issues (vulnerable AD CS certificate templates) to take over a domain.",
+    "userBlood": {
+        "blood_difference": "0H 34M 55S",
+        "created_at": "2023-07-15T19:34:55.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/c1564467-bbf4-424f-aaa0-3329274babd1-avatar.png",
+            "id": 637320,
+            "name": "kozmer"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 6047
 }

@@ -1,235 +1,233 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
-                "difficulty": {
-                    "color": "danger",
-                    "id": 9,
-                    "level": 9,
-                    "text": "Hard",
-                    "title": "Hard"
-                },
-                "id": 48,
-                "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
-                "name": "Whitebox Pentesting 101: Command Injection",
-                "tier": {
-                    "color": "primary",
-                    "id": 4,
-                    "name": "Tier III",
-                    "number": 3
-                },
-                "url": "https://academy.hackthebox.com/module/details/48"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 54,
-                "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
-                "name": "Attacking Web Applications with Ffuf",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/54"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 109,
-                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
-                "name": "Command Injections",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/109"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/21/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 21,
-                "logo": "https://academy.hackthebox.com/storage/modules/21/logo.png",
-                "name": "Introduction to Bash Scripting",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/21"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "24D 23H 11M",
-        "authUserFirstUserTime": "24D 22H 53M",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/f5531447128def5b8c4398d0cc2a14cf.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Medium",
-        "feedbackForChart": {
-            "counterBitHard": 795,
-            "counterBrainFuck": 74,
-            "counterCake": 110,
-            "counterEasy": 445,
-            "counterExHard": 27,
-            "counterHard": 479,
-            "counterMedium": 1822,
-            "counterTooEasy": 871,
-            "counterTooHard": 130,
-            "counterVeryEasy": 147
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 429,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2022-02-16 18:11:49",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/02938ce4-a2c2-4bd0-ad33-80a2b5ebe30a-avatar.png",
-            "id": 27582,
-            "isRespected": false,
-            "name": "Nauten",
-            "profile_url": "https://app.hackthebox.com/profile/27582"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
+            "difficulty": {
+                "color": "danger",
+                "id": 9,
+                "level": 9,
+                "text": "Hard",
+                "title": "Hard"
+            },
+            "id": 48,
+            "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
+            "name": "Whitebox Pentesting 101: Command Injection",
+            "tier": {
+                "color": "primary",
+                "id": 4,
+                "name": "Tier III",
+                "number": 3
+            },
+            "url": "https://academy.hackthebox.com/module/details/48"
         },
-        "maker2": null,
-        "name": "Meta",
-        "os": "Linux",
-        "ownRank": 1607,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2022-01-22T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 72,
-        "rootBlood": {
-            "blood_difference": "0H 44M 21S",
-            "created_at": "2022-01-22T19:44:21.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/aa2e5194-ffe2-4d2d-b4fb-78120c423862-avatar.png",
-                "id": 52045,
-                "name": "InfoSecJack"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/54/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 54,
+            "logo": "https://academy.hackthebox.com/storage/modules/54/logo.png",
+            "name": "Attacking Web Applications with Ffuf",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/54"
         },
-        "root_owns_count": 4816,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.4,
-        "start_mode": "spawn",
-        "static_points": 30,
-        "switchServerWarning": null,
-        "synopsis": "Meta is a medium difficulty Linux machine that focuses on two different CVEs ([CVE-2021-22204](https://nvd.nist.gov/vuln/detail/cve-2021-22204) and [CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)) in ExifTool and ImageMagick, which can be exploited at different stages. Foothold is obtained by uploading a maliciously crafted file to a web application that reads image metadata, in order to trigger Remote Command Execution in ExifTool. Command injection in ImageMagick is then exploited to move laterally to a second user. Finally, privileges can be escalated due to an `env_keep` setting in `sudo` that allows attackers to run arbitrary commands as `root` by setting a custom configuration directory in an environment variable.",
-        "userBlood": {
-            "blood_difference": "0H 37M 25S",
-            "created_at": "2022-01-22T19:37:25.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/3be09cd0-b45f-49fa-be98-b032c6741a55-avatar.png",
-                "id": 13569,
-                "name": "xct"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 109,
+            "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+            "name": "Command Injections",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/109"
         },
-        "user_can_review": true,
-        "user_owns_count": 4958
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/21/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 21,
+            "logo": "https://academy.hackthebox.com/storage/modules/21/logo.png",
+            "name": "Introduction to Bash Scripting",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/21"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "24D 23H 11M",
+    "authUserFirstUserTime": "24D 22H 53M",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/f5531447128def5b8c4398d0cc2a14cf.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Medium",
+    "feedbackForChart": {
+        "counterBitHard": 795,
+        "counterBrainFuck": 74,
+        "counterCake": 110,
+        "counterEasy": 445,
+        "counterExHard": 27,
+        "counterHard": 479,
+        "counterMedium": 1822,
+        "counterTooEasy": 871,
+        "counterTooHard": 130,
+        "counterVeryEasy": 147
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 429,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2022-02-16 18:11:49",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/02938ce4-a2c2-4bd0-ad33-80a2b5ebe30a-avatar.png",
+        "id": 27582,
+        "isRespected": false,
+        "name": "Nauten",
+        "profile_url": "https://app.hackthebox.com/profile/27582"
+    },
+    "maker2": null,
+    "name": "Meta",
+    "os": "Linux",
+    "ownRank": 1607,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2022-01-22T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 72,
+    "rootBlood": {
+        "blood_difference": "0H 44M 21S",
+        "created_at": "2022-01-22T19:44:21.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/aa2e5194-ffe2-4d2d-b4fb-78120c423862-avatar.png",
+            "id": 52045,
+            "name": "InfoSecJack"
+        }
+    },
+    "root_owns_count": 4816,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.4,
+    "start_mode": "spawn",
+    "static_points": 30,
+    "switchServerWarning": null,
+    "synopsis": "Meta is a medium difficulty Linux machine that focuses on two different CVEs ([CVE-2021-22204](https://nvd.nist.gov/vuln/detail/cve-2021-22204) and [CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)) in ExifTool and ImageMagick, which can be exploited at different stages. Foothold is obtained by uploading a maliciously crafted file to a web application that reads image metadata, in order to trigger Remote Command Execution in ExifTool. Command injection in ImageMagick is then exploited to move laterally to a second user. Finally, privileges can be escalated due to an `env_keep` setting in `sudo` that allows attackers to run arbitrary commands as `root` by setting a custom configuration directory in an environment variable.",
+    "userBlood": {
+        "blood_difference": "0H 37M 25S",
+        "created_at": "2022-01-22T19:37:25.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/3be09cd0-b45f-49fa-be98-b032c6741a55-avatar.png",
+            "id": 13569,
+            "name": "xct"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 4958
 }

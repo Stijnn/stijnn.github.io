@@ -1,0 +1,118 @@
+{
+    "authUserHasReviewed": true,
+    "authUserSolve": true,
+    "authUserSolveTime": "5Y 0M 9D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/c4ca4238a0b923820dcc509a6f75849b.svg",
+    "can_access_walkthough": false,
+    "category_name": "Reversing",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/805a8e5c-3328-44fb-a1b9-3f363cd703e2-avatar.png",
+    "creator_id": 1391,
+    "creator_name": "decoder",
+    "description": "Are you able to cheat me and get the flag?",
+    "difficulty": "Easy",
+    "difficulty_chart": {
+        "counterBitHard": 1123,
+        "counterBrainFuck": 214,
+        "counterCake": 2726,
+        "counterEasy": 6716,
+        "counterExHard": 87,
+        "counterHard": 676,
+        "counterMedium": 2753,
+        "counterTooEasy": 4625,
+        "counterTooHard": 160,
+        "counterVeryEasy": 3012
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": null,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "impossible_password.zip",
+    "file_size": "2 KB",
+    "first_blood_time": "5H 26M 28S",
+    "first_blood_user": "arkantolo",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/f0e29ab7-dc1c-4ff5-962a-b309a64d94f4-avatar.png",
+    "first_blood_user_id": 1183,
+    "has_changelog": false,
+    "id": 26,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Impossible Password",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download"
+    ],
+    "points": 0,
+    "recommended": 0,
+    "release_date": "2017-09-01T19:00:00.000000Z",
+    "released": 1,
+    "retired": true,
+    "reviews_count": 4461,
+    "sha256": "815524fa57f7d8ad3593b1400c26ff7a8424e85b365ccdf815f83a790a444341",
+    "show_go_vip": true,
+    "solves": 22052,
+    "stars": 4.9,
+    "state": "retired",
+    "tags": [
+        {
+            "id": 3632,
+            "name": "Vulnerability Assessment",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3701,
+            "name": "Insecure Design",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3739,
+            "name": "C",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3797,
+            "name": "ELF",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4005,
+            "name": "Linux",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4063,
+            "name": "x64",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4141,
+            "name": "Binary Analysis",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4568,
+            "name": "Reverse Engineering",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4573,
+            "name": "Authentication",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": true,
+    "user_submitted_difficulty": 2
+}

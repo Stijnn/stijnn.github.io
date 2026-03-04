@@ -1,255 +1,253 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 280,
-                "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
-                "name": "Web Fuzzing",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/280"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/75/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 75,
-                "logo": "https://academy.hackthebox.com/storage/modules/75/logo.png",
-                "name": "Introduction to Web Applications",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/75"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 77,
-                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
-                "name": "Getting Started",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/77"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 115,
-                "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
-                "name": "Shells & Payloads",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/115"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 158,
-                "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
-                "name": "Pivoting, Tunneling, and Port Forwarding",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/158"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "18H 42M 43S",
-        "authUserFirstUserTime": "18H 42M 39S",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/2c47fcf9c85c7fbdda73a9c1b54fd60e.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 509,
-            "counterBrainFuck": 103,
-            "counterCake": 513,
-            "counterEasy": 3070,
-            "counterExHard": 23,
-            "counterHard": 321,
-            "counterMedium": 1392,
-            "counterTooEasy": 3118,
-            "counterTooHard": 78,
-            "counterVeryEasy": 597
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 721,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": false,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2025-09-07 13:42:43",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/5e058682-1fb0-400c-93ed-e69613340e0f-avatar.png",
-            "id": 389926,
-            "isRespected": false,
-            "name": "kavigihan",
-            "profile_url": "https://app.hackthebox.com/profile/389926"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
         },
-        "maker2": null,
-        "name": "Soulmate",
-        "os": "Linux",
-        "ownRank": 367,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/avatar/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 280,
+            "logo": "https://cdn.services-k8s.prod.aws.htb.systems/content/modules/logo/9e65e8b8-4ba6-47b8-b653-172e3669061f.png",
+            "name": "Web Fuzzing",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/280"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2025-09-06T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 476,
-        "rootBlood": {
-            "blood_difference": "0H 47M 3S",
-            "created_at": "2025-09-06T19:47:03.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/8926d8e6-37f5-4bdf-9b7f-df4470723cfb-avatar.png",
-                "id": 512308,
-                "name": "LazyTitan33"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/75/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 75,
+            "logo": "https://academy.hackthebox.com/storage/modules/75/logo.png",
+            "name": "Introduction to Web Applications",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/75"
         },
-        "root_owns_count": 9230,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 3.4,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "`Soulmate` is an easy difficulty Linux machine that showcases exploitation of [CVE-2025-31161](https://nvd.nist.gov/vuln/detail/CVE-2025-31161), an authentication bypass vulnerability in CrushFTP, allowing players to access an admin user account. By uploading a malicious PHP file to the application's web root, remote command execution is achieved. For privilege escalation, [CVE-2025-32433](https://nvd.nist.gov/vuln/detail/CVE-2025-32433), another remote command execution vulnerability in the Erlang/OTP SSH server is being exploited to gain `root` access.",
-        "userBlood": {
-            "blood_difference": "0H 43M 59S",
-            "created_at": "2025-09-06T19:43:59.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/8926d8e6-37f5-4bdf-9b7f-df4470723cfb-avatar.png",
-                "id": 512308,
-                "name": "LazyTitan33"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 77,
+            "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+            "name": "Getting Started",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/77"
         },
-        "user_can_review": true,
-        "user_owns_count": 9561
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/115/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 115,
+            "logo": "https://academy.hackthebox.com/storage/modules/115/logo.png",
+            "name": "Shells & Payloads",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/115"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/158/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 158,
+            "logo": "https://academy.hackthebox.com/storage/modules/158/logo.png",
+            "name": "Pivoting, Tunneling, and Port Forwarding",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/158"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "18H 42M 43S",
+    "authUserFirstUserTime": "18H 42M 39S",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/2c47fcf9c85c7fbdda73a9c1b54fd60e.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 509,
+        "counterBrainFuck": 103,
+        "counterCake": 513,
+        "counterEasy": 3071,
+        "counterExHard": 23,
+        "counterHard": 321,
+        "counterMedium": 1392,
+        "counterTooEasy": 3118,
+        "counterTooHard": 78,
+        "counterVeryEasy": 597
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 721,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": false,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2025-09-07 13:42:43",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/5e058682-1fb0-400c-93ed-e69613340e0f-avatar.png",
+        "id": 389926,
+        "isRespected": false,
+        "name": "kavigihan",
+        "profile_url": "https://app.hackthebox.com/profile/389926"
+    },
+    "maker2": null,
+    "name": "Soulmate",
+    "os": "Linux",
+    "ownRank": 367,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2025-09-06T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 476,
+    "rootBlood": {
+        "blood_difference": "0H 47M 3S",
+        "created_at": "2025-09-06T19:47:03.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/8926d8e6-37f5-4bdf-9b7f-df4470723cfb-avatar.png",
+            "id": 512308,
+            "name": "LazyTitan33"
+        }
+    },
+    "root_owns_count": 9234,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 3.4,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "`Soulmate` is an easy difficulty Linux machine that showcases exploitation of [CVE-2025-31161](https://nvd.nist.gov/vuln/detail/CVE-2025-31161), an authentication bypass vulnerability in CrushFTP, allowing players to access an admin user account. By uploading a malicious PHP file to the application's web root, remote command execution is achieved. For privilege escalation, [CVE-2025-32433](https://nvd.nist.gov/vuln/detail/CVE-2025-32433), another remote command execution vulnerability in the Erlang/OTP SSH server is being exploited to gain `root` access.",
+    "userBlood": {
+        "blood_difference": "0H 43M 59S",
+        "created_at": "2025-09-06T19:43:59.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/8926d8e6-37f5-4bdf-9b7f-df4470723cfb-avatar.png",
+            "id": 512308,
+            "name": "LazyTitan33"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 9564
 }

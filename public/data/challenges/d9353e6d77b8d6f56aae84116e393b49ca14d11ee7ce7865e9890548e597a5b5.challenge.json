@@ -1,0 +1,103 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "28D 21H 30M",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/b6d767d2f8ed5d21a44b0e5886680cb9.svg",
+    "can_access_walkthough": false,
+    "category_name": "Coding",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/8a14cb28-3ea5-4cf7-861f-ce9bfaf9ceb9-avatar.png",
+    "creator_id": 533354,
+    "creator_name": "131LL",
+    "description": "Volnayan APTs are exfiltrating data through TOR nodes, embedding attack signals in plain sight. Your job is to scan each outbound stream and identify known malicious keywords linked to Operation Blackout. Each keyword has a threat level \u2014 the more hits you find, the higher the danger. Analyze the stream, tally the signals, and calculate the overall threat score.",
+    "difficulty": "Very Easy",
+    "difficulty_chart": {
+        "counterBitHard": 2,
+        "counterBrainFuck": 2,
+        "counterCake": 235,
+        "counterEasy": 49,
+        "counterExHard": 1,
+        "counterHard": 0,
+        "counterMedium": 7,
+        "counterTooEasy": 10,
+        "counterTooHard": 1,
+        "counterVeryEasy": 79
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": true,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": false,
+    "file_name": null,
+    "file_size": null,
+    "first_blood_time": "0H 0M 5S",
+    "first_blood_user": "HTB-Bot",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/591b364c-8506-4b1b-9421-5855a4a117cc-avatar.png",
+    "first_blood_user_id": 16,
+    "has_changelog": false,
+    "id": 917,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Threat Index",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "container"
+    ],
+    "points": 0,
+    "recommended": 0,
+    "release_date": "2025-06-06T20:00:00.000000Z",
+    "released": 1,
+    "retired": true,
+    "reviews_count": 9,
+    "sha256": null,
+    "show_go_vip": true,
+    "solves": 441,
+    "stars": 4.8,
+    "state": "retired",
+    "tags": [
+        {
+            "id": 3633,
+            "name": "Person",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3723,
+            "name": "Python",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3725,
+            "name": "Rust",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3739,
+            "name": "C",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3753,
+            "name": "C++",
+            "tag_category_id": 66
+        },
+        {
+            "id": 4574,
+            "name": "Programming",
+            "tag_category_id": 71
+        }
+    ],
+    "user_can_review": true,
+    "user_submitted_difficulty": 1
+}

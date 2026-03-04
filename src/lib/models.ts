@@ -13,3 +13,14 @@ export type WriteupEntity = Entity<{
     tools: string[] | never[];
     completedOn: string | never;
 }>;
+
+export type ChallengeEntity = Entity<{
+    vendorId: string | number;
+    vendorName: MachineProviders;
+    title: string;
+    description: string;
+    protected: boolean;
+    isPendingMigration: boolean;
+    tags: string[];
+    tools: string[] | never[];
+}>;

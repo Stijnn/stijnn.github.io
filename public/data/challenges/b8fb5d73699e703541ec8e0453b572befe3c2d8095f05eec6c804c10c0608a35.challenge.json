@@ -1,0 +1,164 @@
+{
+    "authUserHasReviewed": false,
+    "authUserSolve": true,
+    "authUserSolveTime": "4Y 7M 2D",
+    "avatar_url": "https://htb-mp-prod-public-storage.s3.eu-central-1.amazonaws.com/challenge_categories/a87ff679a2f3e71d9181a67b7542122c.svg",
+    "can_access_walkthough": false,
+    "category_name": "Pwn",
+    "creator2_avatar": null,
+    "creator2_id": null,
+    "creator2_name": null,
+    "creator_avatar": "https://account.hackthebox.com/storage/users/97c84499-93e1-4bb8-bbc5-679f5cec51ff-avatar.png",
+    "creator_id": 70668,
+    "creator_name": "w3th4nds",
+    "description": "Welcome to our Restaurant. Here, you can eat and drink as much as you want! Just don&#039;t overdo it..",
+    "difficulty": "Easy",
+    "difficulty_chart": {
+        "counterBitHard": 229,
+        "counterBrainFuck": 52,
+        "counterCake": 461,
+        "counterEasy": 1052,
+        "counterExHard": 17,
+        "counterHard": 126,
+        "counterMedium": 543,
+        "counterTooEasy": 897,
+        "counterTooHard": 54,
+        "counterVeryEasy": 482
+    },
+    "dislikeByAuthUser": false,
+    "dislikes": 0,
+    "docker": true,
+    "docker_ip": null,
+    "docker_ports": null,
+    "docker_status": null,
+    "download": true,
+    "file_name": "Restaurant.zip",
+    "file_size": "863 KB",
+    "first_blood_time": "0H 9M 2S",
+    "first_blood_user": "DaysOfLife",
+    "first_blood_user_avatar": "https://account.hackthebox.com/storage/users/1c91903e-ef97-42b6-8e84-40f72cc8f5aa-avatar.png",
+    "first_blood_user_id": 185587,
+    "has_changelog": false,
+    "id": 200,
+    "isRespected": false,
+    "isRespected2": null,
+    "isTodo": false,
+    "likeByAuthUser": false,
+    "likes": 0,
+    "name": "Restaurant",
+    "play_info": {
+        "expires_at": null,
+        "ip": null,
+        "ports": null,
+        "status": null
+    },
+    "play_methods": [
+        "download",
+        "container"
+    ],
+    "points": "20",
+    "recommended": 0,
+    "release_date": "2021-02-26T20:00:00.000000Z",
+    "released": 1,
+    "retired": false,
+    "reviews_count": 349,
+    "sha256": "6ad9732f8d6cd5b467afb4b1fda948ef50191606d22096543794b5ff04b8607a",
+    "show_go_vip": false,
+    "solves": 3997,
+    "stars": 4.9,
+    "state": "active",
+    "tags": [
+        {
+            "id": 3632,
+            "name": "Vulnerability Assessment",
+            "tag_category_id": 71
+        },
+        {
+            "id": 3640,
+            "name": "Buffer Overflow",
+            "tag_category_id": 65
+        },
+        {
+            "id": 3739,
+            "name": "C",
+            "tag_category_id": 66
+        },
+        {
+            "id": 3752,
+            "name": "Assembly",
+            "tag_category_id": 66
+        },
+        {
+            "id": 4005,
+            "name": "Linux",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4063,
+            "name": "x64",
+            "tag_category_id": 67
+        },
+        {
+            "id": 4136,
+            "name": "Binary Exploitation",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4145,
+            "name": "Exploit Development",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4203,
+            "name": "Decompilation",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4274,
+            "name": "Disassembly",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4298,
+            "name": "ret2libc",
+            "tag_category_id": 69
+        },
+        {
+            "id": 4336,
+            "name": "Ghidra",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4395,
+            "name": "IDA",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4398,
+            "name": "GDB",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4438,
+            "name": "pwntools",
+            "tag_category_id": 70
+        },
+        {
+            "id": 4568,
+            "name": "Reverse Engineering",
+            "tag_category_id": 71
+        },
+        {
+            "id": 4570,
+            "name": "Software & OS exploitation",
+            "tag_category_id": 71
+        },
+        {
+            "id": 5063,
+            "name": "Binary Ninja",
+            "tag_category_id": 70
+        }
+    ],
+    "user_can_review": false,
+    "user_submitted_difficulty": 4
+}

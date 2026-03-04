@@ -1,235 +1,233 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/17/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 17,
-                "logo": "https://academy.hackthebox.com/storage/modules/17/logo.png",
-                "name": "Hacking WordPress",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/17"
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 23,
-                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
-                "name": "File Inclusion",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/23"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 51,
-                "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
-                "name": "Linux Privilege Escalation",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/51"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/84/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 84,
-                "logo": "https://academy.hackthebox.com/storage/modules/84/logo.png",
-                "name": "Using CrackMapExec",
-                "tier": {
-                    "color": "primary",
-                    "id": 4,
-                    "name": "Tier III",
-                    "number": 3
-                },
-                "url": "https://academy.hackthebox.com/module/details/84"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 77,
-                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
-                "name": "Getting Started",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/77"
-            },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "9D 1H 12M",
-        "authUserFirstUserTime": "9D 0H 28M",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/eb4e685c033d8af0b8cc00446f295f9d.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 1056,
-            "counterBrainFuck": 171,
-            "counterCake": 1101,
-            "counterEasy": 6794,
-            "counterExHard": 53,
-            "counterHard": 640,
-            "counterMedium": 3544,
-            "counterTooEasy": 5443,
-            "counterTooHard": 180,
-            "counterVeryEasy": 1967
+            "url": "https://academy.hackthebox.com/module/details/19"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 432,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2022-02-14 20:12:05",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/6709e637-01a0-4934-9320-1d9c3a711ee8-avatar.png",
-            "id": 92926,
-            "isRespected": false,
-            "name": "secnigma",
-            "profile_url": "https://app.hackthebox.com/profile/92926"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/17/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 17,
+            "logo": "https://academy.hackthebox.com/storage/modules/17/logo.png",
+            "name": "Hacking WordPress",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/17"
         },
-        "maker2": null,
-        "name": "Paper",
-        "os": "Linux",
-        "ownRank": 1714,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 23,
+            "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+            "name": "File Inclusion",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/23"
         },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2022-02-05T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 326,
-        "rootBlood": {
-            "blood_difference": "0H 29M 19S",
-            "created_at": "2022-02-05T19:29:19.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/c6703a8a-8942-4aaf-869b-8992a6b0ba62-avatar.png",
-                "id": 12507,
-                "name": "Ziemni"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/51/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 51,
+            "logo": "https://academy.hackthebox.com/storage/modules/51/logo.png",
+            "name": "Linux Privilege Escalation",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/51"
         },
-        "root_owns_count": 18920,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.5,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "Paper is an easy Linux machine that features an Apache server on ports 80 and 443, which are serving the HTTP and HTTPS versions of a website respectively. The website on port 80 returns a default server webpage but the HTTP response header reveals a hidden domain. This hidden domain is running a WordPress blog, whose version is vulnerable to [CVE-2019-17671](https://wpscan.com/vulnerability/3413b879-785f-4c9f-aa8a-5a4a1d5e0ba2). This vulnerability allows us to view the confidential information stored in the draft posts of the blog, which reveal another URL leading to an employee chat system. This chat system is based on Rocketchat. Reading through the chats we find that there is a bot running which can be queried for specific information. We can exploit the bot functionality to obtain the password of a user on the system. Further host enumeration reveals that the sudo version is vulnerable to [CVE-2021-3560](https://www.exploit-db.com/exploits/50011) and can be exploited to elevate to root privileges.",
-        "userBlood": {
-            "blood_difference": "0H 23M 52S",
-            "created_at": "2022-02-05T19:23:52.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
-                "id": 139466,
-                "name": "szymex73"
-            }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/84/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 84,
+            "logo": "https://academy.hackthebox.com/storage/modules/84/logo.png",
+            "name": "Using CrackMapExec",
+            "tier": {
+                "color": "primary",
+                "id": 4,
+                "name": "Tier III",
+                "number": 3
+            },
+            "url": "https://academy.hackthebox.com/module/details/84"
         },
-        "user_can_review": true,
-        "user_owns_count": 20751
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 77,
+            "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+            "name": "Getting Started",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/77"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "9D 1H 12M",
+    "authUserFirstUserTime": "9D 0H 28M",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/eb4e685c033d8af0b8cc00446f295f9d.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 1056,
+        "counterBrainFuck": 171,
+        "counterCake": 1101,
+        "counterEasy": 6794,
+        "counterExHard": 53,
+        "counterHard": 640,
+        "counterMedium": 3544,
+        "counterTooEasy": 5443,
+        "counterTooHard": 180,
+        "counterVeryEasy": 1967
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 432,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2022-02-14 20:12:05",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/6709e637-01a0-4934-9320-1d9c3a711ee8-avatar.png",
+        "id": 92926,
+        "isRespected": false,
+        "name": "secnigma",
+        "profile_url": "https://app.hackthebox.com/profile/92926"
+    },
+    "maker2": null,
+    "name": "Paper",
+    "os": "Linux",
+    "ownRank": 1714,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2022-02-05T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 326,
+    "rootBlood": {
+        "blood_difference": "0H 29M 19S",
+        "created_at": "2022-02-05T19:29:19.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/c6703a8a-8942-4aaf-869b-8992a6b0ba62-avatar.png",
+            "id": 12507,
+            "name": "Ziemni"
+        }
+    },
+    "root_owns_count": 18922,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.5,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "Paper is an easy Linux machine that features an Apache server on ports 80 and 443, which are serving the HTTP and HTTPS versions of a website respectively. The website on port 80 returns a default server webpage but the HTTP response header reveals a hidden domain. This hidden domain is running a WordPress blog, whose version is vulnerable to [CVE-2019-17671](https://wpscan.com/vulnerability/3413b879-785f-4c9f-aa8a-5a4a1d5e0ba2). This vulnerability allows us to view the confidential information stored in the draft posts of the blog, which reveal another URL leading to an employee chat system. This chat system is based on Rocketchat. Reading through the chats we find that there is a bot running which can be queried for specific information. We can exploit the bot functionality to obtain the password of a user on the system. Further host enumeration reveals that the sudo version is vulnerable to [CVE-2021-3560](https://www.exploit-db.com/exploits/50011) and can be exploited to elevate to root privileges.",
+    "userBlood": {
+        "blood_difference": "0H 23M 52S",
+        "created_at": "2022-02-05T19:23:52.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/fd97fab8-31dd-432c-a870-a04069527009-avatar.png",
+            "id": 139466,
+            "name": "szymex73"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 20754
 }

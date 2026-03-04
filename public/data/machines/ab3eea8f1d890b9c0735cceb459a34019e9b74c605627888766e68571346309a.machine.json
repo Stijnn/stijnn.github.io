@@ -1,175 +1,173 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 23,
-                "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
-                "name": "File Inclusion",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/23"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/23/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 77,
-                "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
-                "name": "Getting Started",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/77"
+            "id": 23,
+            "logo": "https://academy.hackthebox.com/storage/modules/23/logo.png",
+            "name": "File Inclusion",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 1,
-                    "level": 1,
-                    "text": "Fundamental",
-                    "title": "Fundamental"
-                },
-                "id": 18,
-                "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
-                "name": "Linux Fundamentals",
-                "tier": {
-                    "color": "dark",
-                    "id": 1,
-                    "name": "Tier 0",
-                    "number": 0
-                },
-                "url": "https://academy.hackthebox.com/module/details/18"
+            "url": "https://academy.hackthebox.com/module/details/23"
+        },
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/77/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "16H 35M 16S",
-        "authUserFirstUserTime": "16H 17M 26S",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/285ba8819710b6ae1f67bc0e5914ffd9.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Easy",
-        "feedbackForChart": {
-            "counterBitHard": 1041,
-            "counterBrainFuck": 126,
-            "counterCake": 625,
-            "counterEasy": 3499,
-            "counterExHard": 36,
-            "counterHard": 551,
-            "counterMedium": 2494,
-            "counterTooEasy": 3887,
-            "counterTooHard": 130,
-            "counterVeryEasy": 1014
+            "id": 77,
+            "logo": "https://academy.hackthebox.com/storage/modules/77/logo.png",
+            "name": "Getting Started",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/77"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 533,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2023-03-12 11:35:16",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/6761d81e-f0dd-42f2-8815-091539f640e5-avatar.png",
-            "id": 396413,
-            "isRespected": false,
-            "name": "rajHere",
-            "profile_url": "https://app.hackthebox.com/profile/396413"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/18/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 1,
+                "level": 1,
+                "text": "Fundamental",
+                "title": "Fundamental"
+            },
+            "id": 18,
+            "logo": "https://academy.hackthebox.com/storage/modules/18/logo.png",
+            "name": "Linux Fundamentals",
+            "tier": {
+                "color": "dark",
+                "id": 1,
+                "name": "Tier 0",
+                "number": 0
+            },
+            "url": "https://academy.hackthebox.com/module/details/18"
         },
-        "maker2": null,
-        "name": "Inject",
-        "os": "Linux",
-        "ownRank": 627,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
-        },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2023-03-11T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 358,
-        "rootBlood": {
-            "blood_difference": "0H 54M 22S",
-            "created_at": "2023-03-11T19:54:22.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/779cdd32-c20b-4d74-a1e0-deb8a59a42f0-avatar.png",
-                "id": 141036,
-                "name": "pottm"
-            }
-        },
-        "root_owns_count": 11250,
-        "season_id": 1,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.3,
-        "start_mode": "spawn",
-        "static_points": 20,
-        "switchServerWarning": null,
-        "synopsis": "Inject is an Easy Difficulty Linux machine featuring a website with file upload functionality vulnerable to Local File Inclusion (LFI). By exploiting the LFI vulnerability, files on the system can be enumerated, revealing that the web application uses a specific version of the `Spring-Cloud-Function-Web` module susceptible to `CVE-2022-22963`. Exploiting this vulnerability grants an initial foothold as the `frank` user. Lateral movement is achieved by further file enumeration, which discloses a plaintext password for `phil`. A cronjob running on the machine can then be exploited to execute a malicious `Ansible` playbook, ultimately obtaining a reverse shell as the `root` user.",
-        "userBlood": {
-            "blood_difference": "0H 42M 52S",
-            "created_at": "2023-03-11T19:42:52.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/8a1f0298-e34e-4ffb-90d1-3b4f58e7cc9d-avatar.png",
-                "id": 131751,
-                "name": "Palermo"
-            }
-        },
-        "user_can_review": true,
-        "user_owns_count": 12466
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/19"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "16H 35M 16S",
+    "authUserFirstUserTime": "16H 17M 26S",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/285ba8819710b6ae1f67bc0e5914ffd9.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Easy",
+    "feedbackForChart": {
+        "counterBitHard": 1041,
+        "counterBrainFuck": 126,
+        "counterCake": 625,
+        "counterEasy": 3501,
+        "counterExHard": 36,
+        "counterHard": 551,
+        "counterMedium": 2495,
+        "counterTooEasy": 3888,
+        "counterTooHard": 130,
+        "counterVeryEasy": 1014
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 533,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2023-03-12 11:35:16",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/6761d81e-f0dd-42f2-8815-091539f640e5-avatar.png",
+        "id": 396413,
+        "isRespected": false,
+        "name": "rajHere",
+        "profile_url": "https://app.hackthebox.com/profile/396413"
+    },
+    "maker2": null,
+    "name": "Inject",
+    "os": "Linux",
+    "ownRank": 627,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2023-03-11T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 358,
+    "rootBlood": {
+        "blood_difference": "0H 54M 22S",
+        "created_at": "2023-03-11T19:54:22.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/779cdd32-c20b-4d74-a1e0-deb8a59a42f0-avatar.png",
+            "id": 141036,
+            "name": "pottm"
+        }
+    },
+    "root_owns_count": 11252,
+    "season_id": 1,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.3,
+    "start_mode": "spawn",
+    "static_points": 20,
+    "switchServerWarning": null,
+    "synopsis": "Inject is an Easy Difficulty Linux machine featuring a website with file upload functionality vulnerable to Local File Inclusion (LFI). By exploiting the LFI vulnerability, files on the system can be enumerated, revealing that the web application uses a specific version of the `Spring-Cloud-Function-Web` module susceptible to `CVE-2022-22963`. Exploiting this vulnerability grants an initial foothold as the `frank` user. Lateral movement is achieved by further file enumeration, which discloses a plaintext password for `phil`. A cronjob running on the machine can then be exploited to execute a malicious `Ansible` playbook, ultimately obtaining a reverse shell as the `root` user.",
+    "userBlood": {
+        "blood_difference": "0H 42M 52S",
+        "created_at": "2023-03-11T19:42:52.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/8a1f0298-e34e-4ffb-90d1-3b4f58e7cc9d-avatar.png",
+            "id": 131751,
+            "name": "Palermo"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 12468
 }

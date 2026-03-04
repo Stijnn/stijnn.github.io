@@ -1,155 +1,153 @@
 {
-    "info": {
-        "academy_modules": [
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
-                "difficulty": {
-                    "color": "danger",
-                    "id": 9,
-                    "level": 9,
-                    "text": "Hard",
-                    "title": "Hard"
-                },
-                "id": 48,
-                "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
-                "name": "Whitebox Pentesting 101: Command Injection",
-                "tier": {
-                    "color": "primary",
-                    "id": 4,
-                    "name": "Tier III",
-                    "number": 3
-                },
-                "url": "https://academy.hackthebox.com/module/details/48"
+    "academy_modules": [
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/48/avatar.png",
+            "difficulty": {
+                "color": "danger",
+                "id": 9,
+                "level": 9,
+                "text": "Hard",
+                "title": "Hard"
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
-                "difficulty": {
-                    "color": "warning",
-                    "id": 6,
-                    "level": 6,
-                    "text": "Medium",
-                    "title": "Medium"
-                },
-                "id": 109,
-                "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
-                "name": "Command Injections",
-                "tier": {
-                    "color": "info",
-                    "id": 3,
-                    "name": "Tier II",
-                    "number": 2
-                },
-                "url": "https://academy.hackthebox.com/module/details/109"
+            "id": 48,
+            "logo": "https://academy.hackthebox.com/storage/modules/48/logo.png",
+            "name": "Whitebox Pentesting 101: Command Injection",
+            "tier": {
+                "color": "primary",
+                "id": 4,
+                "name": "Tier III",
+                "number": 3
             },
-            {
-                "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
-                "difficulty": {
-                    "color": "success",
-                    "id": 3,
-                    "level": 3,
-                    "text": "Easy",
-                    "title": "Easy"
-                },
-                "id": 19,
-                "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
-                "name": "Network Enumeration with Nmap",
-                "tier": {
-                    "color": "success",
-                    "id": 2,
-                    "name": "Tier I",
-                    "number": 1
-                },
-                "url": "https://academy.hackthebox.com/module/details/19"
-            }
-        ],
-        "active": false,
-        "authUserFirstRootTime": "15D 1H 55M",
-        "authUserFirstUserTime": "14D 23H 13M",
-        "authUserHasReviewed": false,
-        "authUserHasSubmittedMatrix": false,
-        "authUserInRootOwns": true,
-        "authUserInUserOwns": true,
-        "avatar": "/avatars/cd481f826b11d14255f1202570740ad0.png",
-        "botHasBlood": false,
-        "can_access_walkthrough": false,
-        "difficultyText": "Medium",
-        "feedbackForChart": {
-            "counterBitHard": 557,
-            "counterBrainFuck": 47,
-            "counterCake": 116,
-            "counterEasy": 532,
-            "counterExHard": 21,
-            "counterHard": 264,
-            "counterMedium": 1219,
-            "counterTooEasy": 925,
-            "counterTooHard": 69,
-            "counterVeryEasy": 155
+            "url": "https://academy.hackthebox.com/module/details/48"
         },
-        "free": false,
-        "has_changelog": false,
-        "id": 525,
-        "info_status": null,
-        "ip": null,
-        "isGuidedEnabled": true,
-        "isSingleFlag": false,
-        "isTodo": false,
-        "machinePwnedDate": "2023-02-05 20:55:43",
-        "machine_mode": null,
-        "maker": {
-            "avatar": "https://account.hackthebox.com/storage/users/54576c78-d8ad-428a-9f5a-08d2334de902-avatar.png",
-            "id": 15515,
-            "isRespected": false,
-            "name": "Derezzed",
-            "profile_url": "https://app.hackthebox.com/profile/15515"
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/109/avatar.png",
+            "difficulty": {
+                "color": "warning",
+                "id": 6,
+                "level": 6,
+                "text": "Medium",
+                "title": "Medium"
+            },
+            "id": 109,
+            "logo": "https://academy.hackthebox.com/storage/modules/109/logo.png",
+            "name": "Command Injections",
+            "tier": {
+                "color": "info",
+                "id": 3,
+                "name": "Tier II",
+                "number": 2
+            },
+            "url": "https://academy.hackthebox.com/module/details/109"
         },
-        "maker2": null,
-        "name": "Investigation",
-        "os": "Linux",
-        "ownRank": 1372,
-        "playInfo": {
-            "active_player_count": 0,
-            "expires_at": null,
-            "isActive": false,
-            "isSpawned": null,
-            "isSpawning": false,
-            "life_remaining": null
-        },
-        "points": 0,
-        "priceTier": 1,
-        "recommended": false,
-        "release": "2023-01-21T19:00:00.000Z",
-        "requiredSubscription": "VIP",
-        "retired": true,
-        "reviews_count": 243,
-        "rootBlood": {
-            "blood_difference": "0H 23M 49S",
-            "created_at": "2023-01-21T19:23:49.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/3be09cd0-b45f-49fa-be98-b032c6741a55-avatar.png",
-                "id": 13569,
-                "name": "xct"
-            }
-        },
-        "root_owns_count": 4052,
-        "season_id": null,
-        "show_go_vip": true,
-        "show_go_vip_server": false,
-        "sp_flag": 0,
-        "stars": 4.4,
-        "start_mode": "spawn",
-        "static_points": 30,
-        "switchServerWarning": null,
-        "synopsis": "Investigation is a Linux box rated as medium difficulty, which features a web application that provides a service for digital forensic analysis of image files. The server utilizes the ExifTool utility to analyze the image, however, the version being used has a command injection vulnerability that can be exploited to gain an initial foothold on the box as the user `www-data`. By analyzing logs found in a Windows Event logs file, it is possible to escalate privileges to the user `smorton`. To achieve the final goal of gaining root access, the user must reverse engineer a binary that can be run by the user `smorton` with sudo access and then exploit it to elevate privileges to root.",
-        "userBlood": {
-            "blood_difference": "0H 17M 46S",
-            "created_at": "2023-01-21T19:17:46.000Z",
-            "user": {
-                "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
-                "id": 77141,
-                "name": "jkr"
-            }
-        },
-        "user_can_review": true,
-        "user_owns_count": 4367
-    }
+        {
+            "avatar": "https://academy.hackthebox.com/storage/modules/19/avatar.png",
+            "difficulty": {
+                "color": "success",
+                "id": 3,
+                "level": 3,
+                "text": "Easy",
+                "title": "Easy"
+            },
+            "id": 19,
+            "logo": "https://academy.hackthebox.com/storage/modules/19/logo.png",
+            "name": "Network Enumeration with Nmap",
+            "tier": {
+                "color": "success",
+                "id": 2,
+                "name": "Tier I",
+                "number": 1
+            },
+            "url": "https://academy.hackthebox.com/module/details/19"
+        }
+    ],
+    "active": false,
+    "authUserFirstRootTime": "15D 1H 55M",
+    "authUserFirstUserTime": "14D 23H 13M",
+    "authUserHasReviewed": false,
+    "authUserHasSubmittedMatrix": false,
+    "authUserInRootOwns": true,
+    "authUserInUserOwns": true,
+    "avatar": "/avatars/cd481f826b11d14255f1202570740ad0.png",
+    "botHasBlood": false,
+    "can_access_walkthrough": false,
+    "difficultyText": "Medium",
+    "feedbackForChart": {
+        "counterBitHard": 557,
+        "counterBrainFuck": 47,
+        "counterCake": 116,
+        "counterEasy": 532,
+        "counterExHard": 21,
+        "counterHard": 264,
+        "counterMedium": 1219,
+        "counterTooEasy": 925,
+        "counterTooHard": 69,
+        "counterVeryEasy": 155
+    },
+    "free": false,
+    "has_changelog": false,
+    "id": 525,
+    "info_status": null,
+    "ip": null,
+    "isGuidedEnabled": true,
+    "isSingleFlag": false,
+    "isTodo": false,
+    "machinePwnedDate": "2023-02-05 20:55:43",
+    "machine_mode": null,
+    "maker": {
+        "avatar": "https://account.hackthebox.com/storage/users/54576c78-d8ad-428a-9f5a-08d2334de902-avatar.png",
+        "id": 15515,
+        "isRespected": false,
+        "name": "Derezzed",
+        "profile_url": "https://app.hackthebox.com/profile/15515"
+    },
+    "maker2": null,
+    "name": "Investigation",
+    "os": "Linux",
+    "ownRank": 1372,
+    "playInfo": {
+        "active_player_count": 0,
+        "expires_at": null,
+        "isActive": false,
+        "isSpawned": null,
+        "isSpawning": false,
+        "life_remaining": null
+    },
+    "points": 0,
+    "priceTier": 1,
+    "recommended": false,
+    "release": "2023-01-21T19:00:00.000Z",
+    "requiredSubscription": "VIP",
+    "retired": true,
+    "reviews_count": 243,
+    "rootBlood": {
+        "blood_difference": "0H 23M 49S",
+        "created_at": "2023-01-21T19:23:49.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/3be09cd0-b45f-49fa-be98-b032c6741a55-avatar.png",
+            "id": 13569,
+            "name": "xct"
+        }
+    },
+    "root_owns_count": 4052,
+    "season_id": null,
+    "show_go_vip": true,
+    "show_go_vip_server": false,
+    "sp_flag": 0,
+    "stars": 4.4,
+    "start_mode": "spawn",
+    "static_points": 30,
+    "switchServerWarning": null,
+    "synopsis": "Investigation is a Linux box rated as medium difficulty, which features a web application that provides a service for digital forensic analysis of image files. The server utilizes the ExifTool utility to analyze the image, however, the version being used has a command injection vulnerability that can be exploited to gain an initial foothold on the box as the user `www-data`. By analyzing logs found in a Windows Event logs file, it is possible to escalate privileges to the user `smorton`. To achieve the final goal of gaining root access, the user must reverse engineer a binary that can be run by the user `smorton` with sudo access and then exploit it to elevate privileges to root.",
+    "userBlood": {
+        "blood_difference": "0H 17M 46S",
+        "created_at": "2023-01-21T19:17:46.000Z",
+        "user": {
+            "avatar": "https://account.hackthebox.com/storage/users/69e4165b-5a45-4501-a063-e913082a2c77-avatar.png",
+            "id": 77141,
+            "name": "jkr"
+        }
+    },
+    "user_can_review": true,
+    "user_owns_count": 4367
 }
